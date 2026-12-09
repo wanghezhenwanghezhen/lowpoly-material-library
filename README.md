@@ -11,6 +11,7 @@
 | 需要 | 内容 |
 |---|---|
 | 在模型上铺石板、木板、花砖或砂石 | [12 套室外 PBR](assets/paving/README.md)，共 48 张贴图，附 UV 方向、物理周期、收口拼样及验证工具。 |
+| 对比写实花砖与 Lowpoly 花砖 | [3 张两色基色图](assets/paving/motifs-lowpoly/)，与写实场心、直边和阳角共用 UV；[复算程序](assets/paving/lowpoly_flowers.py)按花纹覆盖率取样。 |
 | 为室外部件选材 | [91 个室外候选](materials/outdoor/index.json)，按屋面 16、外墙 21、道路及铺地 18、地形 16、植被 8、水体 5、户外设施 7 项编组。 |
 | 检索所有候选和试色 | [R03 总目录](catalog/r03.json)，共 120 个材质候选，每个有三个试色方案。其余 29 个候选保留在总目录，可按 ID 查用。 |
 | 查室内和物件专类 | [室内](materials/indoor/index.json)与[物件](materials/objects/index.json)的独立索引已预留，当前收录数均为 0。 |

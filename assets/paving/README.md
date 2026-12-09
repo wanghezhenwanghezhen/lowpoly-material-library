@@ -20,6 +20,8 @@
 
 ![5×5 花砖四个阳角、直边和场心](flower-5x5.jpg)
 
+**Lowpoly 两色花砖候选。** 对同一套净面和 UV，可换用独立的[场心](motifs-lowpoly/flower_field.png)、[直边](motifs-lowpoly/flower_border.png)和[阳角](motifs-lowpoly/flower_corner.png)基色图。三张均为 192 × 192 px。程序在加骨料前提取花纹覆盖率，再按 4 × 4 样本缩小，保留金色芯线所占的留白。可用 `python lowpoly_flowers.py --check` 对 110,592 个输出纹素复算。保留原 PBR 与实例变换即可进行同机位材质比较。
+
 [拼样四十道接口的采样记录](flower-joins.json)给出了各块角度、纹样端口和边缘色差。[逐材质测量](surface-measurements.json)记录法线对高度的回算、粗糙度范围及周期接边。样张来自固定光照的 GGX 近似。应用到模型后还须检查实际 UV、几何、接缝、相机与目标屏幕尺寸。
 
 **来源及许可。** 以上图像基于固定种子、周期噪声与解析花纹生成。公开版保留 48 张原始贴图和两张原创预览。图像、文档与材质数据适用 CC BY 4.0；生成代码适用 Apache-2.0。署名请使用 lowpoly-material-library contributors，并附仓库地址与修改说明。

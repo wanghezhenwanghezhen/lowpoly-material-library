@@ -6,7 +6,6 @@ import math
 import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-from scipy.ndimage import gaussian_filter
 
 OUT = Path(__file__).resolve().parent
 EPS = 1e-7
@@ -68,11 +67,13 @@ def ellipse(x,y,rx,ry,angle=0):
     co,si=np.cos(angle),np.sin(angle)
     xn=x*co+y*si;yn=-x*si+y*co
     return mask_at(1-np.sqrt((xn/rx)**2+(yn/ry)**2),.025)
-def flower(s,kind,clean=False):
+def flower(s,kind,clean=False,coverage_only=False):
     u,v=np.broadcast_arrays(s.u,s.v); x=u-.5;y=v-.5; a=np.arctan2(y,x); r=np.hypot(x,y)
-    base=backdrop(s.height,s.width)
+    base=np.zeros((s.height,s.width,3),np.float32) if coverage_only else backdrop(s.height,s.width)
     def paint(m,c):
         nonlocal base
+        if coverage_only:
+            c = [1, 1, 1] if c in (TEAL, PINE, RUST) else [0, 0, 0]
         base=layer(base,m,c)
     def edge_lambda(edge_axis, reach): # straight stem with warm core
         paint(line(edge_axis,.022)*reach,TEAL)
@@ -124,7 +125,7 @@ def flower(s,kind,clean=False):
         paint(ellipse(u-.705,v-.705,.109,.064,.7854),TEAL)
         paint(ellipse(u-.710,v-.710,.082,.041,.7854),RUST)
         paint(ellipse(u-.710,v-.710,.047,.013,.7854),HONEY)
-    if clean:return base
+    if clean or coverage_only:return base
     # Integrally pigmented cement: the printed colour has negligible relief.
     micro=s.noise(270,270); dust=s.noise(92,92); mottling=s.noise(7,7)
     pale=sat((micro-.85)*.9); dark=sat((-micro-1.05)*1.1)
@@ -233,6 +234,7 @@ def png(path,arr):
 def img8(a):
     return np.rint(np.clip(a,0,1)*255).astype(np.uint8)
 def make(key):
+    from scipy.ndimage import gaussian_filter
     w,h,xmm,ymm,span,seed,name,orient=SPECS[key]
     s=Sample(w,h,seed)
     if key.startswith("flower_"): base,height,rough,metallic=flower(s,key)
