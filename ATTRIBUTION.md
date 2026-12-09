@@ -6,6 +6,8 @@
 |---|---|---|
 | `tools/*.py` | 为本库编写的检索、校验、程序制图、GLB 建模和渲染代码 | [Apache-2.0](LICENSE) |
 | `assets/paving/*.py` | 项目铺地套件的程序制图与验证代码 | [Apache-2.0](LICENSE) |
+| `contracts/paving/**/*.py` | 铺地材质接缝、图像剖面和版本检查程序，以及可重复的合成测试 | [Apache-2.0](LICENSE) |
+| `contracts/paving/` 中的 Markdown 与 JSON | 原创材质交接规范和合成数据 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | `catalog/r03.json`、`materials/*/index.json` | 项目编写的材质资料和分类。保留拟合起点、技术描述、独立试色及已定义的语义槽 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | `assets/paving/` 中的 PNG、JPG、JSON 及说明 | 项目按固定种子、周期函数和解析花纹制作的贴图、图版、布局及测量资料，见[套件说明](assets/paving/README.md) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | `examples/` 的 PNG、GLB 及指纹 | 由库内脚本从数字参数生成的试件、贴图、示意图及渲染图 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |

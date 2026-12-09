@@ -8,6 +8,8 @@
 
 ## 从哪里开始
 
+铺地设计与渲染可以共用[铺地材质交接规范](contracts/paving/references/paving-material-review.md)。在仓库根目录运行 `python contracts/paving/scripts/paving_material_review.py verify-contract` 即可读回版本与文件指纹。需要复核目标实帧时，按规范分别提供邻地、人视与地图机位的输入，对照同一块石材的顶面、侧面和普通灰缝。
+
 | 需要 | 内容 |
 |---|---|
 | 在模型上铺石板、木板、花砖或砂石 | [12 套室外 PBR](assets/paving/README.md)，共 48 张贴图，附 UV 方向、物理周期、收口拼样及验证工具。 |
