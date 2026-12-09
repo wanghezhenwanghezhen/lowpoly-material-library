@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-21",
+  "name_zh": "同心环带 · 长卵密嵌",
+  "family": "鹅卵石路",
+  "pattern": "同心环带",
+  "finish": "长卵密嵌",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    5.32
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "eb8c436921ec565f2516e4952b310b09f275d830b8b34ce13bcacd8e6aed51e1",
+    "normal.png": "62943ad5ae3fb2c1cb5406e86805e05fa9766fde0bfaf04853a05877961edd0b",
+    "orm.png": "b64e3be7fde91a119ffa0b6bfc7392194395d8024fcdfbd722c02ed8533834be",
+    "height.png": "275d983359d18f389d4d7ae565ad2ecd4d0cc3fae1b01d9014134babc95f8ba5"
+  }
+}

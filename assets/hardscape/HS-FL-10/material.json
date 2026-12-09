@@ -1,0 +1,34 @@
+{
+  "id": "HS-FL-10",
+  "name_zh": "双环钱纹 · 斜排嵌芯",
+  "family": "花砖",
+  "pattern": "双环钱纹",
+  "finish": "斜排嵌芯",
+  "description": "图案由通体色层分区，砖边与灰缝独立。",
+  "physical_repeat_mm": [
+    320,
+    320
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    0.0,
+    1.6
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "ed1e68dbc16d5eb6ef403d59283111692268d5c9802274a1ca96539aefe27e2d",
+    "normal.png": "5492e8be100b83555e185a3aa2646cbfbc90b21b28d58393d066038e6f076108",
+    "orm.png": "bf914bb9c07509123c571c4fcdd6db132e008bf133738c90d0915e9c7a5c2006",
+    "height.png": "81414939fca9a253b34432243e9970c59a60a0fbf73c1b90b5d6127ab4aedb16"
+  }
+}

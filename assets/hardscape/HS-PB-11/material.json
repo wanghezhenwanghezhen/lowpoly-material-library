@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-11",
+  "name_zh": "人字交织 · 黑白嵌花",
+  "family": "鹅卵石路",
+  "pattern": "人字交织",
+  "finish": "黑白嵌花",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    4.715
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "a660ad4130153581403c9426d2b8273230cd89a0d6b2585cc82f595cbfdd54a7",
+    "normal.png": "ab66d0c8413c2c4337e3f5e5096add2d2a211af3733d16aea3f91e76409e8bf6",
+    "orm.png": "6be616ae5a5e7d0bac08a24bffed43bf600b58ecbc7fd1ddb66531f6914757cb",
+    "height.png": "7cded0ac381aeab1d14465631a310176e0152f7ffb9057e36ddc9f292ed5e3d8"
+  }
+}

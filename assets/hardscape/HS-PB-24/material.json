@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-24",
+  "name_zh": "同心环带 · 小卵细拼",
+  "family": "鹅卵石路",
+  "pattern": "同心环带",
+  "finish": "小卵细拼",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    3.414
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "409c90958b62a3b1c24f23f74831b59b625ac50c0548d82e5e22b32caf46a033",
+    "normal.png": "acd6dce15dc0d9382284fc57b660c32c9c91167c4d39356829c61d7f224ba667",
+    "orm.png": "ab54047a1c1dfa69c62ccd6847d3d0f4eef1f9b5f69992f8172a98db0f7de21a",
+    "height.png": "68c062164b3f8fb608b050701244ef5fa08e8358e2c7cb140977bea05566b96b"
+  }
+}

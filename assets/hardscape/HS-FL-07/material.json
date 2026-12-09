@@ -1,0 +1,34 @@
+{
+  "id": "HS-FL-07",
+  "name_zh": "八角星芒 · 直边",
+  "family": "花砖",
+  "pattern": "八角星芒",
+  "finish": "直边",
+  "description": "图案由通体色层分区，砖边与灰缝独立。",
+  "physical_repeat_mm": [
+    320,
+    320
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北；北侧为外缘，沿 U 续接",
+  "height_range_mm": [
+    0.0,
+    1.6
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "71c173e714a8c4623a97eb791baa5d4a1ac3cd499b334d6f7fec84c8f3c0451a",
+    "normal.png": "c31690f9edb1236d176d5f987e3341e132fdcf90cc7e49efa415a535840aebe8",
+    "orm.png": "0436b9d7e36e03e01d6db3182344830105856e795eb6f595716218087d349aa8",
+    "height.png": "85e009a324a372acf1064289862acd9a16ec771a128e53ebc77781ee8ef80777"
+  }
+}

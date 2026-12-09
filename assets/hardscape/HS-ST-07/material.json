@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-07",
+  "name_zh": "长短条板 · 细凿石灰岩",
+  "family": "石板与透水铺面",
+  "pattern": "长短条板",
+  "finish": "细凿石灰岩",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.618,
+    0.417
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "dbf82fa9a46b52dffe56140a32bda6906c5d1dd9f734cac17d19990ce841c93a",
+    "normal.png": "8a35d537fd3386a012abba9753768f91d27025fa9c06e2bc1c1fa1c781189592",
+    "orm.png": "14b4d74875fdb514f0328f5f29d79f34151764e99d2e265ab810762dc8595c35",
+    "height.png": "c9b33f07bd8b0884e4deabc6293c2272019506d1a1ec6f7423b8cfb811bab542"
+  }
+}

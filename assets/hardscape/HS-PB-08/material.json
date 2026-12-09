@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-08",
+  "name_zh": "曲流水纹 · 小卵细拼",
+  "family": "鹅卵石路",
+  "pattern": "曲流水纹",
+  "finish": "小卵细拼",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    3.423
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "3562bf9fc128a188a42c29323825e559707a1e158ec4b0666f3d33fec1b3f0da",
+    "normal.png": "e05e88ac3ea77223c647385c878db4a589a69e81efdfdda4a488a50040af3e98",
+    "orm.png": "b6ee887106a21344f06e65f5e7acf661c578e39a7cd2283e9ea594a25ac18516",
+    "height.png": "76c16a4c2a04aad5d925a98a5979aef83f69dcd4f88b0e22d2c2c2969e458009"
+  }
+}

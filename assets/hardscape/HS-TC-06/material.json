@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-06",
+  "name_zh": "四条断续导向肋 · 石材整雕",
+  "family": "盲道",
+  "pattern": "四条断续导向肋",
+  "finish": "石材整雕",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右、V 向上；连续导向肋沿 V",
+  "height_range_mm": [
+    -1.717,
+    4.217
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "91d79a8fbbbc8e963878d79f83269b74dc87f92174521e2d1f3a61557f6181d3",
+    "normal.png": "57f475a26f67f3bde86d0fb05bf39ead5701465498732d0632261a3c3eaf6297",
+    "orm.png": "bab716c91cd7e0513bdcc097925d854a609fdea2addd8d05429c142f1341032d",
+    "height.png": "a48dc1e1620dd1c2fd1d8253e6b521ed65640ea3115f338a2b9aa9e77fc3f9aa"
+  }
+}

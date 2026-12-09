@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-14",
+  "name_zh": "方阵提示圆点 · 石材整雕",
+  "family": "盲道",
+  "pattern": "方阵提示圆点",
+  "finish": "石材整雕",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -1.717,
+    4.214
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "862b3099149fb871f5683121b2fa70b31a180e9ac5c4f65c6cd11f5993863842",
+    "normal.png": "515d2f37f3c3d039b9f69b80c48362837243888e2af8a5f0851bf519581c7ec4",
+    "orm.png": "3819f5a43c0186f988f5197b43bb0500f6e5d58e22c764df4c964768fefc78a9",
+    "height.png": "e68c46351b1b78b147728b305c93b3701234ded41f1da63231df87fe4a8b8edc"
+  }
+}

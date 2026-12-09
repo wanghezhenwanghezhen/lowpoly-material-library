@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-10",
+  "name_zh": "嵌角八边板 · 层理板岩",
+  "family": "石板与透水铺面",
+  "pattern": "嵌角八边板",
+  "finish": "层理板岩",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.62,
+    0.512
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "bd670a352ced95107e00dda576e700340e45fd559c426d7f5229f53571830f25",
+    "normal.png": "344ef01ae99090597be92c0c250761a67a97cf50c2a91d16e8a76bc00094d6a6",
+    "orm.png": "eac77a44d5ee94596857b59f176dbcc621e8cff13388ce3b52d65a5584a9433f",
+    "height.png": "108fd67a5f8873a8a17e0237fd6002f0071e323b6f6f29b12e7234a9afa71af3"
+  }
+}

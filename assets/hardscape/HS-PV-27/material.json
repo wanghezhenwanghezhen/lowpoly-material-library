@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-27",
+  "name_zh": "六角蜂巢 · 锯切砂岩",
+  "family": "地砖",
+  "pattern": "六角蜂巢",
+  "finish": "锯切砂岩",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.629,
+    0.417
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "538384582c3a07816b55b02d332094820a81572fcf019d90ce3aa61f4071eeb2",
+    "normal.png": "1e7ad7f006de744e82491ee582cd20852b45f9871ff06bfcf9e9db38d4b70704",
+    "orm.png": "f8bf4a19203db1a52dfd95af2598ddbd5397f6fb5e264687494487e9c9f7f37d",
+    "height.png": "73de7ea1825b10892d6ea2f63bf911b94ac7c145d7c766408d4e27850420b667"
+  }
+}

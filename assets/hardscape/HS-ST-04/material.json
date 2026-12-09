@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-04",
+  "name_zh": "冰裂拼石 · 露砂再生石",
+  "family": "石板与透水铺面",
+  "pattern": "冰裂拼石",
+  "finish": "露砂再生石",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.845,
+    0.44
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "542ac83c0bcd1acdf09996936ea0d333308a4d1065b6d790ca2c5bdccb9709b7",
+    "normal.png": "8f2fd1613eb171b563ba34b1358cdd269a46ac8eab59228977e66aeee2db4621",
+    "orm.png": "3f399e946b754b98f75cf3c3bcf573aee000dc9198320dc45c358670b00bc649",
+    "height.png": "ef039688d6034d3d71b8c170e37e8574e0f41a9f6dd3bb50bf8777b04010641a"
+  }
+}

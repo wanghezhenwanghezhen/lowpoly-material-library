@@ -1,0 +1,34 @@
+{
+  "id": "HS-FL-14",
+  "name_zh": "风车叶 · 斜排嵌芯",
+  "family": "花砖",
+  "pattern": "风车叶",
+  "finish": "斜排嵌芯",
+  "description": "图案由通体色层分区，砖边与灰缝独立。",
+  "physical_repeat_mm": [
+    320,
+    320
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    0.0,
+    1.6
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "ae4312f9c6410961b37933c15f3787e1fceb103a79e02d0b0cb3cd1c97d9869c",
+    "normal.png": "ffda9ba2e0958b7ec75031ecf2800fa83772cff73d245dc25858af72bc15aa34",
+    "orm.png": "96071cbd61edb46dcb440a66884853b5b5fe1d7b3b53e855e2c2dd74634c92f5",
+    "height.png": "23d6cd050d6dbf165beb6d3b4710905c100306613838828ba4ac583904adc326"
+  }
+}

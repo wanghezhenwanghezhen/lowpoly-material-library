@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-11",
+  "name_zh": "嵌角八边板 · 细凿石灰岩",
+  "family": "石板与透水铺面",
+  "pattern": "嵌角八边板",
+  "finish": "细凿石灰岩",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.626,
+    0.419
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "52918f1562bdabe165c2d30ab4a4400c3c3f5de66aad59e0761289030fdccbb1",
+    "normal.png": "af36ef0f7216b6c5d80b627af1f0064701f355ed3af67463c304f31a5118adcf",
+    "orm.png": "7a893e3cf06d8e01dc02325583726bfdb88812c861baf24749cf0fdf50636bf1",
+    "height.png": "cda9304ab96cf199ed88dece0680d441eee6977d4c997ab29f89c229b83b196e"
+  }
+}

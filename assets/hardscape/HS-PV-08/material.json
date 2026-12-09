@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-08",
+  "name_zh": "半砖跑缝 · 火烧玄武岩",
+  "family": "地砖",
+  "pattern": "半砖跑缝",
+  "finish": "火烧玄武岩",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.702,
+    0.438
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "4dbb99d2dd56a48794561e1f88f2f83c0b5e6a8d9b1a0aac49b23f1e2b54df18",
+    "normal.png": "3f74c91c640c222c21b54292bafb1cd8dc17d3819844823fbfbd6214a0bccf63",
+    "orm.png": "05f8d2b99f98c95d4e31d69f46d42e86611a5a979f565b04e797003c811a9a73",
+    "height.png": "6822e09a378f0942f7321eb1ee20ac1133ea6f54ef7d22c7dc876e5857c35247"
+  }
+}

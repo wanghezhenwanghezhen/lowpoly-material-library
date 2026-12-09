@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-19",
+  "name_zh": "错列提示圆点 · 金属嵌条嵌钉",
+  "family": "盲道",
+  "pattern": "错列提示圆点",
+  "finish": "金属嵌条嵌钉",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -1.631,
+    4.937
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "798c45a56d09616c9c006e73f66fd412f24113eaa9dca7b01e85ad27d257dabb",
+    "normal.png": "e5330761431762d5ffd3f4040859e10d0a64b53717cfcf9ffef53955d8b09ac0",
+    "orm.png": "e325386bf02949e6868f0219a6925b57539316b76f5692dc6642d65e5a8d904d",
+    "height.png": "4b43973cbdddbd4603293d73cb013c411b67a83708b82b5232aa28f4d80ea5ca"
+  }
+}

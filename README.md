@@ -8,10 +8,13 @@
 
 ## 从哪里开始
 
+硬质铺地已扩展到 175 项。140 套新增 PBR 包括花砖、地砖、导向与提示盲道、沙砾、嵌铺鹅卵石和石板。每套提供米制周期与四张贴图。[看全部新增铺地缩略图](assets/hardscape/lookbook.md) · [材质规格与接线](assets/hardscape/README.md)
+
 铺地设计与渲染可以共用[铺地材质交接规范](contracts/paving/references/paving-material-review.md)。在仓库根目录运行 `python contracts/paving/scripts/paving_material_review.py verify-contract` 即可读回版本与文件指纹。需要复核目标实帧时，按规范分别提供邻地、人视与地图机位的输入，对照同一块石材的顶面、侧面和普通灰缝。
 
 | 需要 | 内容 |
 |---|---|
+| 批量选择花砖、盲道、沙砾、卵石或石板 | [新增 140 套硬质铺地](assets/hardscape/lookbook.md)，可用 `python tools/catalog.py --group hardscape` 检索新旧共 175 项。 |
 | 在模型上铺石板、木板、花砖或砂石 | [12 套室外 PBR](assets/paving/README.md)，共 48 张贴图，附 UV 方向、物理周期、收口拼样及验证工具。 |
 | 对比写实花砖与 Lowpoly 花砖 | [3 张两色基色图](assets/paving/motifs-lowpoly/)，与写实场心、直边和阳角共用 UV；[复算程序](assets/paving/lowpoly_flowers.py)按花纹覆盖率取样。 |
 | 为室外部件选材 | [91 个室外候选](materials/outdoor/index.json)，按屋面 16、外墙 21、道路及铺地 18、地形 16、植被 8、水体 5、户外设施 7 项编组。 |

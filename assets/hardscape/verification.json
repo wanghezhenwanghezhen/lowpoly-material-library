@@ -1,0 +1,159 @@
+{
+  "original_entries": 35,
+  "expanded_entries": 175,
+  "new_sets": 140,
+  "map_files": 560,
+  "unique_albedos": 140,
+  "family_counts": {
+    "花砖": 28,
+    "地砖": 32,
+    "盲道": 20,
+    "沙砾": 20,
+    "鹅卵石路": 24,
+    "石板与透水铺面": 16
+  },
+  "normal_max_error_deg": 0.3875391052386753,
+  "uv_translation_max_arithmetic_error": 0,
+  "patterned_corner_pairs": [
+    {
+      "corner": "HS-FL-04",
+      "straight": "HS-FL-03",
+      "rgb_mean_E_S": [
+        1.8880208333333333,
+        1.9105902777777777
+      ]
+    },
+    {
+      "corner": "HS-FL-08",
+      "straight": "HS-FL-07",
+      "rgb_mean_E_S": [
+        2.1805555555555554,
+        1.9236111111111112
+      ]
+    },
+    {
+      "corner": "HS-FL-12",
+      "straight": "HS-FL-11",
+      "rgb_mean_E_S": [
+        1.9991319444444444,
+        1.7508680555555556
+      ]
+    },
+    {
+      "corner": "HS-FL-16",
+      "straight": "HS-FL-15",
+      "rgb_mean_E_S": [
+        2.0850694444444446,
+        1.6397569444444444
+      ]
+    },
+    {
+      "corner": "HS-FL-20",
+      "straight": "HS-FL-19",
+      "rgb_mean_E_S": [
+        1.8697916666666667,
+        2.1605902777777777
+      ]
+    },
+    {
+      "corner": "HS-FL-24",
+      "straight": "HS-FL-23",
+      "rgb_mean_E_S": [
+        1.8628472222222223,
+        2.0190972222222223
+      ]
+    },
+    {
+      "corner": "HS-FL-28",
+      "straight": "HS-FL-27",
+      "rgb_mean_E_S": [
+        1.8272569444444444,
+        1.9626736111111112
+      ]
+    }
+  ],
+  "tactile_profiles": [
+    {
+      "id": "HS-TC-01",
+      "features_across_U": 3
+    },
+    {
+      "id": "HS-TC-02",
+      "features_across_U": 3
+    },
+    {
+      "id": "HS-TC-03",
+      "features_across_U": 3
+    },
+    {
+      "id": "HS-TC-04",
+      "features_across_U": 3
+    },
+    {
+      "id": "HS-TC-05",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-06",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-07",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-08",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-09",
+      "features_across_U": 5
+    },
+    {
+      "id": "HS-TC-10",
+      "features_across_U": 5
+    },
+    {
+      "id": "HS-TC-11",
+      "features_across_U": 5
+    },
+    {
+      "id": "HS-TC-12",
+      "features_across_U": 5
+    },
+    {
+      "id": "HS-TC-13",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-14",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-15",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-16",
+      "features_across_U": 4
+    },
+    {
+      "id": "HS-TC-17",
+      "features_across_U": 6
+    },
+    {
+      "id": "HS-TC-18",
+      "features_across_U": 6
+    },
+    {
+      "id": "HS-TC-19",
+      "features_across_U": 6
+    },
+    {
+      "id": "HS-TC-20",
+      "features_across_U": 6
+    }
+  ],
+  "units": "mm",
+  "application": "game art candidate"
+}

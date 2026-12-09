@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-03",
+  "name_zh": "三条连续导向肋 · 金属嵌条嵌钉",
+  "family": "盲道",
+  "pattern": "三条连续导向肋",
+  "finish": "金属嵌条嵌钉",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右、V 向上；连续导向肋沿 V",
+  "height_range_mm": [
+    -1.631,
+    4.939
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "af0695d5fcb8d486dbb6ad939f540dec6d5150857857aec8386120f86ac8b3df",
+    "normal.png": "79b6f5419d9bbe1e5df82449b8086c7306b455315299c5be524c5c3b3b085f3b",
+    "orm.png": "da2898520f69e65a5320e74fda5b6d7d36a13945cee68e3ed019128df7f4e453",
+    "height.png": "af7b6e782d136ada866c847c4fa43d8859de51c4fdd4df22c202839cd84e8fe2"
+  }
+}

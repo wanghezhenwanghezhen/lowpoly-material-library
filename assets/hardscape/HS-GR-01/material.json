@@ -1,0 +1,34 @@
+{
+  "id": "HS-GR-01",
+  "name_zh": "压实细砂 · 均匀细铺",
+  "family": "沙砾",
+  "pattern": "压实细砂",
+  "finish": "均匀细铺",
+  "description": "按粒径、粒形和覆盖率铺设，基质从石粒间露出。",
+  "physical_repeat_mm": [
+    160,
+    160
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.191,
+    0.878
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "f40d85ae43a2e53f4afe2dbca85b88bbb5d0e505f9b1a0abd6e70c029983c82e",
+    "normal.png": "a31b5c88906f550d646d89c457def34f86903073c99281d536b6d404b73ac889",
+    "orm.png": "0b7fe34081e663fd52ff089edd2a56523d5e5234d93ac9713c7611ef53a5a3bd",
+    "height.png": "ada849026aa8ca49a3a903ba214a337f7831482b35ab668d88bbed8813af9544"
+  }
+}

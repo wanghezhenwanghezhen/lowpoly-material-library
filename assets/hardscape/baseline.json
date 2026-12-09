@@ -1,0 +1,45 @@
+{
+  "basis": "Previous local visual catalog entries usable for outdoor paving, loose sand, deck materials and related edging. Trial palettes are not additional entries.",
+  "source_commit": "a3c4de6a68860e6a38a98f94e3225c0f0be87d12",
+  "recipe_ids": [
+    "M-008",
+    "M-009",
+    "M-010",
+    "M-011",
+    "M-015",
+    "M-024",
+    "M-027",
+    "M-031",
+    "M-032",
+    "M-036",
+    "M-041",
+    "M-050",
+    "M-053",
+    "M-082",
+    "M-085",
+    "M-093",
+    "M-094",
+    "M-098",
+    "M-104",
+    "M-114"
+  ],
+  "pbr_ids": [
+    "bed",
+    "flower_border",
+    "flower_corner",
+    "flower_field",
+    "metal",
+    "pebble",
+    "pebble_alt",
+    "pebble_light",
+    "stone",
+    "stone_edge",
+    "wood",
+    "wood_end"
+  ],
+  "variant_ids": [
+    "flower_field-lp",
+    "flower_border-lp",
+    "flower_corner-lp"
+  ]
+}

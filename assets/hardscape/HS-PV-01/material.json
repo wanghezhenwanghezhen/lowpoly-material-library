@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-01",
+  "name_zh": "十字方格 · 烧结陶土",
+  "family": "地砖",
+  "pattern": "十字方格",
+  "finish": "烧结陶土",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.62,
+    0.298
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "0c7bf768e43ec00f5ffb0fba3b330d23741e3f42cea16d3a021138faf1ba711a",
+    "normal.png": "45bba35b70c81b77a0eb6d2042143a3ec8b07302ab22254bb5ad018c9906a7db",
+    "orm.png": "428522675ab1b0261e80d302c75de283eee85a467be2796401a349e7ab364199",
+    "height.png": "50aa76364b52477ad383484382ced23eb8adeb0b23d1c567a897a74230989d0c"
+  }
+}

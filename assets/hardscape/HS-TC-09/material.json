@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-09",
+  "name_zh": "五条窄导向肋 · 一体压制混凝土",
+  "family": "盲道",
+  "pattern": "五条窄导向肋",
+  "finish": "一体压制混凝土",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右、V 向上；连续导向肋沿 V",
+  "height_range_mm": [
+    -1.635,
+    4.538
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "a83641aa49a7daa28ac94be9162ef90faff2418b97852b0c23eced59bc4aea17",
+    "normal.png": "078eab27cabcf84d661102be9a73190559b3f7a12b3b41ac5ba86b576facada3",
+    "orm.png": "2dd03ecfc13c911f61c535dc99e3a763fc09e2d240ae3c8b0341d213b719fe09",
+    "height.png": "d790b5a0709f2dd3a1ce016169e63a1eeb29a22cfffb0fa08365fe5b2eb7217f"
+  }
+}

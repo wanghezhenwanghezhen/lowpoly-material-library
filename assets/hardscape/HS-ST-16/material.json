@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-16",
+  "name_zh": "宽缝透水小方石 · 露砂再生石",
+  "family": "石板与透水铺面",
+  "pattern": "宽缝透水小方石",
+  "finish": "露砂再生石",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.948,
+    0.439
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "419b996d7f1cc24820e65b7cf3088884bd126f8697ebf67f667b64534dbfaaf3",
+    "normal.png": "fd5f3a16ddd897cf1535c0d3f9216fd0a7d64813f5b048d1394c3fd1763a89c0",
+    "orm.png": "2380bd40549f73d92bf280eb758d1224e378be3f6865ab8b4e33231f58245c98",
+    "height.png": "85f955ead0b3596ad69ddfc90ccf4d5677cf4651b627956d3ba9b19826f5b394"
+  }
+}

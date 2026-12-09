@@ -1,0 +1,34 @@
+{
+  "id": "HS-FL-26",
+  "name_zh": "扇贝鱼鳞 · 斜排嵌芯",
+  "family": "花砖",
+  "pattern": "扇贝鱼鳞",
+  "finish": "斜排嵌芯",
+  "description": "图案由通体色层分区，砖边与灰缝独立。",
+  "physical_repeat_mm": [
+    320,
+    320
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    0.0,
+    1.6
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "8001d5e8975309ee6070a4b39f6b228d79df11384f77c299c625fee0b6d40f35",
+    "normal.png": "94766dd9db2a2d02f71d2523050359cd456c6d910d7bf6125e44e537f26229f0",
+    "orm.png": "518f55a236b3ec6d58134b61cc852bf47958e8785cdcb6422658572906e5a1ff",
+    "height.png": "6a978c2f1964aca6b8cd097f317cdb213f8fe86672e7ebd91d7bbb4869b1b3bc"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-01",
+  "name_zh": "顺向立铺 · 长卵密嵌",
+  "family": "鹅卵石路",
+  "pattern": "顺向立铺",
+  "finish": "长卵密嵌",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    5.316
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "27d2ffb8907cb21f5816951a0393acf3aa6d5367e60cfa7979994c61904c8716",
+    "normal.png": "62981fd454f224defeb09eb87b96b61b414e4e42a112aef58e6d91d9d96a7118",
+    "orm.png": "0f94d2007d1c8f6ae9d816fb9427e514f0b4d9cf8df581208ce69bb0093bd547",
+    "height.png": "6ce0b28b1f6fd865deb6af0ca1a9fb7cc590d0c3f5d3811ee6480faed330ea81"
+  }
+}

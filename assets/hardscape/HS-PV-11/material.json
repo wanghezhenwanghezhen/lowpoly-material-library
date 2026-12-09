@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-11",
+  "name_zh": "三分之一错缝 · 锯切砂岩",
+  "family": "地砖",
+  "pattern": "三分之一错缝",
+  "finish": "锯切砂岩",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.618,
+    0.419
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "3d311dc25ff11945d882a1284b6b9a07490240b46795184307e9fc2abbc63969",
+    "normal.png": "9269ffc94f588af89705678b6b71196fa3946c2d6ee245c1da43db5d24461edc",
+    "orm.png": "9f0bf01cf29237ee413597648208511d8370c23c17347425acd70c08ff2547f6",
+    "height.png": "e73173f740268ecdedeaaa88d4c0ae52370817ed4c506e48672458b2808a8deb"
+  }
+}

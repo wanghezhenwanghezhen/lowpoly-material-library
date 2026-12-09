@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-09",
+  "name_zh": "三分之一错缝 · 烧结陶土",
+  "family": "地砖",
+  "pattern": "三分之一错缝",
+  "finish": "烧结陶土",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.618,
+    0.304
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "c1fdcef1a11cb654fb8c9427c9b00bc0f5703c39736988a6d103365f2810428a",
+    "normal.png": "7caba1e6636746ba5533bb73d98cda3c5641aebdde720eed10c8657fbe121b0c",
+    "orm.png": "3e6b84009754c841dfb2f5dfd4414c9c00c670e78bdc13f4c4049f1923601d46",
+    "height.png": "8013c3e202b965d88b2656ff9229f906d8d99b9fd9b3d702af8cadac4d82cbba"
+  }
+}

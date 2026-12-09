@@ -1,0 +1,34 @@
+{
+  "id": "HS-FL-02",
+  "name_zh": "莲瓣团花 · 斜排嵌芯",
+  "family": "花砖",
+  "pattern": "莲瓣团花",
+  "finish": "斜排嵌芯",
+  "description": "图案由通体色层分区，砖边与灰缝独立。",
+  "physical_repeat_mm": [
+    320,
+    320
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    0.0,
+    1.6
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "7dc91f2dca1bbfc28d20579c9d76b2a0310df6cdb46ab6f9d1283fabf380e8df",
+    "normal.png": "93c60b2f85d61b5aaf033e39759a261453804134c0784b45a5c6b4f7b406612b",
+    "orm.png": "4d073b963c58d88e78f3c40e80d3dc0d32f77a42e36f808a087e20d597efeda0",
+    "height.png": "29b1a2ec642bfa71eb3aeb7b32251e589dd7aa6a88edca5d9e619fc384efcfce"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "HS-FL-23",
+  "name_zh": "叠菱绶带 · 直边",
+  "family": "花砖",
+  "pattern": "叠菱绶带",
+  "finish": "直边",
+  "description": "图案由通体色层分区，砖边与灰缝独立。",
+  "physical_repeat_mm": [
+    320,
+    320
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北；北侧为外缘，沿 U 续接",
+  "height_range_mm": [
+    0.0,
+    1.6
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "0b55b6218f8b8d7751e85233240e7fc01c9aa1a15da3214340f386b8065ab69b",
+    "normal.png": "338270c973dec606ad70d970de0cd068bfe49ccc8740a8168b9737c0f32180fd",
+    "orm.png": "aab094439a72a5f3a74b4c90781806da6fe0fd63fbe9b68dea78d4aeb76893e0",
+    "height.png": "06de5813927a95ec4893d14c1c0f990c819421d160078862bdb56672d76eb561"
+  }
+}

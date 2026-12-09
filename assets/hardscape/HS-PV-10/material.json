@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-10",
+  "name_zh": "三分之一错缝 · 细骨料混凝土",
+  "family": "地砖",
+  "pattern": "三分之一错缝",
+  "finish": "细骨料混凝土",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.62,
+    0.512
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "4cea788121a978ea0f24aea4aa96a0ee092bac0a559f54566abe13a967e84823",
+    "normal.png": "38f49bc56a1842e018239e140e05b4c17d446236b636bb3d86f1488a03fedeac",
+    "orm.png": "ffbe9eb40acaa76d70443577b7a533197c93387d9f3941b20f320a83a22117aa",
+    "height.png": "0e7bda441ba203cbcb02bc08570258633aa2559c99912ecebbea3741a1a6bab2"
+  }
+}

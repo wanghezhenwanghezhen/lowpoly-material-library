@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-15",
+  "name_zh": "中心团花 · 黑白嵌花",
+  "family": "鹅卵石路",
+  "pattern": "中心团花",
+  "finish": "黑白嵌花",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    4.725
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "704adddbf8fd715345ec30f260168407d4fa753f816851f363bb55e6b1af4386",
+    "normal.png": "11ad404c459fd6989ac3aee13afcd1c1759f552d98c788ff0ec0ea2881d2fb21",
+    "orm.png": "94583651b51aa29a98d2ce15a53a953b99b46d4fc4b94e13e23c6134cd1900b6",
+    "height.png": "ed56a948d095e2b2d0cbe30c49aac0e989a6047a7acd2c5a9ebcbb7607c0a80f"
+  }
+}

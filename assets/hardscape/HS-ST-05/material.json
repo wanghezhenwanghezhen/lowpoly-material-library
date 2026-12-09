@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-05",
+  "name_zh": "长短条板 · 荔枝面花岗岩",
+  "family": "石板与透水铺面",
+  "pattern": "长短条板",
+  "finish": "荔枝面花岗岩",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.618,
+    0.302
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "bf0cb18b8c760244b69d8b1b494158af5e096dae3cb7614abee140e5bec71f64",
+    "normal.png": "0af9006a101bd4bc3c6a9ee02aedfcb5f9ebeda833938fbed4ed3ce0ee245084",
+    "orm.png": "24ae9b1635116a6967a13f99c3c2dc5bac45962315002f475c244a25218190d7",
+    "height.png": "99e35692ad216b48ccd9c76e987fe2009bc3178775597769028274eb9b5b590c"
+  }
+}

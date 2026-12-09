@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-13",
+  "name_zh": "席纹双拼 · 烧结陶土",
+  "family": "地砖",
+  "pattern": "席纹双拼",
+  "finish": "烧结陶土",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.62,
+    0.304
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "781c624ff0aa7a81b3bef291d24bb91436a887fae2b899d22f9d657add92eadf",
+    "normal.png": "c4f44eb940179517ad928964bca19bbcc9961424e1000a8b1d24e8e0684972f2",
+    "orm.png": "6e2e645a21963e683bfddca0d280102de2b3221c05ea3c32a4c8be1c35fe8abd",
+    "height.png": "ebf7804faf65acac5ab5abae6dab4f21e67323f5c52640a4d0b3b2e3f600e9df"
+  }
+}

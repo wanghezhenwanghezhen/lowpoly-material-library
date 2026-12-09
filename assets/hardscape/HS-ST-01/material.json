@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-01",
+  "name_zh": "冰裂拼石 · 荔枝面花岗岩",
+  "family": "石板与透水铺面",
+  "pattern": "冰裂拼石",
+  "finish": "荔枝面花岗岩",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.619,
+    0.298
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "4f4b345389157363c98e01d14405910027196c50dd7b94334f01e93a64075626",
+    "normal.png": "d23189b73ed399328a8c3436a73dd0daf87f9250eaec4462b14b640208bd76d7",
+    "orm.png": "56b46efadc063b91833441e3fd7bb9e9af1fe97340d24386db3a201123215e94",
+    "height.png": "0e45f125cdb8c991ab2ef7d3c1bd65c7b056b353a0767e92ae065b082642f6a9"
+  }
+}

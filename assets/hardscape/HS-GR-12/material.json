@@ -1,0 +1,34 @@
+{
+  "id": "HS-GR-12",
+  "name_zh": "石屑级配 · 分带过渡",
+  "family": "沙砾",
+  "pattern": "石屑级配",
+  "finish": "分带过渡",
+  "description": "按粒径、粒形和覆盖率铺设，基质从石粒间露出。",
+  "physical_repeat_mm": [
+    280,
+    280
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.154,
+    4.129
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "4958fdb1a015069fcb3b3a28003705fe747b382a67163595be3a24a10f539ce2",
+    "normal.png": "688adaa57cdb10c2f1c75ce26483b369e23a58171377ebb632c967c9a688948d",
+    "orm.png": "be8ac0a27a98e4e928a663d774771f1f9f5aa27778d583d7b0c231073b1d1293",
+    "height.png": "4df51492f483c9e5c76367a3cdb6e54377853be1523f892cbeb47c4b1675df52"
+  }
+}

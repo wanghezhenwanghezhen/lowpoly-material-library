@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-19",
+  "name_zh": "扇鳞弧铺 · 黑白嵌花",
+  "family": "鹅卵石路",
+  "pattern": "扇鳞弧铺",
+  "finish": "黑白嵌花",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    4.718
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "a20a1968d86ab3b2b55410c528a8d64515f540c0337259ac3b6fff1a0b00a3e7",
+    "normal.png": "8e00d09f422261b6251036dc07e73ecfc1d613a3a908e5f66691e752a9d85ad2",
+    "orm.png": "595a35ed293e31214594774112590c2e746686021b570a9c8a546521a144b892",
+    "height.png": "d3f1fa6271367b579b91c7f93f0fac57d849464cc16b2bfb11369baec4aefefb"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-21",
+  "name_zh": "斜铺菱格 · 烧结陶土",
+  "family": "地砖",
+  "pattern": "斜铺菱格",
+  "finish": "烧结陶土",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.617,
+    0.309
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "87d53669ed75caf47760a2fa5416ce246732bed02dac504a9f715f0f1b857489",
+    "normal.png": "e957d87b8f16215d19ca0a72fe65218caf1731dab85b31434d81b48c1e704779",
+    "orm.png": "7f0a99aa16c05e02c22919c0280f58bdfd0aa1da0f87857f097efe8438c5eec5",
+    "height.png": "c691f89db1bca544d69dc43a8c0b4cd689632da22dff8d542464d472dfd20328"
+  }
+}

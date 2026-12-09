@@ -1,0 +1,985 @@
+{
+  "revision": "hardscape-1",
+  "materials": [
+    {
+      "id": "HS-FL-01",
+      "name": "莲瓣团花 · 场心",
+      "group": "花砖",
+      "metadata": "HS-FL-01/material.json",
+      "preview": "HS-FL-01/preview.webp"
+    },
+    {
+      "id": "HS-FL-02",
+      "name": "莲瓣团花 · 斜排嵌芯",
+      "group": "花砖",
+      "metadata": "HS-FL-02/material.json",
+      "preview": "HS-FL-02/preview.webp"
+    },
+    {
+      "id": "HS-FL-03",
+      "name": "莲瓣团花 · 直边",
+      "group": "花砖",
+      "metadata": "HS-FL-03/material.json",
+      "preview": "HS-FL-03/preview.webp"
+    },
+    {
+      "id": "HS-FL-04",
+      "name": "莲瓣团花 · 阳角",
+      "group": "花砖",
+      "metadata": "HS-FL-04/material.json",
+      "preview": "HS-FL-04/preview.webp"
+    },
+    {
+      "id": "HS-FL-05",
+      "name": "八角星芒 · 场心",
+      "group": "花砖",
+      "metadata": "HS-FL-05/material.json",
+      "preview": "HS-FL-05/preview.webp"
+    },
+    {
+      "id": "HS-FL-06",
+      "name": "八角星芒 · 斜排嵌芯",
+      "group": "花砖",
+      "metadata": "HS-FL-06/material.json",
+      "preview": "HS-FL-06/preview.webp"
+    },
+    {
+      "id": "HS-FL-07",
+      "name": "八角星芒 · 直边",
+      "group": "花砖",
+      "metadata": "HS-FL-07/material.json",
+      "preview": "HS-FL-07/preview.webp"
+    },
+    {
+      "id": "HS-FL-08",
+      "name": "八角星芒 · 阳角",
+      "group": "花砖",
+      "metadata": "HS-FL-08/material.json",
+      "preview": "HS-FL-08/preview.webp"
+    },
+    {
+      "id": "HS-FL-09",
+      "name": "双环钱纹 · 场心",
+      "group": "花砖",
+      "metadata": "HS-FL-09/material.json",
+      "preview": "HS-FL-09/preview.webp"
+    },
+    {
+      "id": "HS-FL-10",
+      "name": "双环钱纹 · 斜排嵌芯",
+      "group": "花砖",
+      "metadata": "HS-FL-10/material.json",
+      "preview": "HS-FL-10/preview.webp"
+    },
+    {
+      "id": "HS-FL-11",
+      "name": "双环钱纹 · 直边",
+      "group": "花砖",
+      "metadata": "HS-FL-11/material.json",
+      "preview": "HS-FL-11/preview.webp"
+    },
+    {
+      "id": "HS-FL-12",
+      "name": "双环钱纹 · 阳角",
+      "group": "花砖",
+      "metadata": "HS-FL-12/material.json",
+      "preview": "HS-FL-12/preview.webp"
+    },
+    {
+      "id": "HS-FL-13",
+      "name": "风车叶 · 场心",
+      "group": "花砖",
+      "metadata": "HS-FL-13/material.json",
+      "preview": "HS-FL-13/preview.webp"
+    },
+    {
+      "id": "HS-FL-14",
+      "name": "风车叶 · 斜排嵌芯",
+      "group": "花砖",
+      "metadata": "HS-FL-14/material.json",
+      "preview": "HS-FL-14/preview.webp"
+    },
+    {
+      "id": "HS-FL-15",
+      "name": "风车叶 · 直边",
+      "group": "花砖",
+      "metadata": "HS-FL-15/material.json",
+      "preview": "HS-FL-15/preview.webp"
+    },
+    {
+      "id": "HS-FL-16",
+      "name": "风车叶 · 阳角",
+      "group": "花砖",
+      "metadata": "HS-FL-16/material.json",
+      "preview": "HS-FL-16/preview.webp"
+    },
+    {
+      "id": "HS-FL-17",
+      "name": "重瓣海棠 · 场心",
+      "group": "花砖",
+      "metadata": "HS-FL-17/material.json",
+      "preview": "HS-FL-17/preview.webp"
+    },
+    {
+      "id": "HS-FL-18",
+      "name": "重瓣海棠 · 斜排嵌芯",
+      "group": "花砖",
+      "metadata": "HS-FL-18/material.json",
+      "preview": "HS-FL-18/preview.webp"
+    },
+    {
+      "id": "HS-FL-19",
+      "name": "重瓣海棠 · 直边",
+      "group": "花砖",
+      "metadata": "HS-FL-19/material.json",
+      "preview": "HS-FL-19/preview.webp"
+    },
+    {
+      "id": "HS-FL-20",
+      "name": "重瓣海棠 · 阳角",
+      "group": "花砖",
+      "metadata": "HS-FL-20/material.json",
+      "preview": "HS-FL-20/preview.webp"
+    },
+    {
+      "id": "HS-FL-21",
+      "name": "叠菱绶带 · 场心",
+      "group": "花砖",
+      "metadata": "HS-FL-21/material.json",
+      "preview": "HS-FL-21/preview.webp"
+    },
+    {
+      "id": "HS-FL-22",
+      "name": "叠菱绶带 · 斜排嵌芯",
+      "group": "花砖",
+      "metadata": "HS-FL-22/material.json",
+      "preview": "HS-FL-22/preview.webp"
+    },
+    {
+      "id": "HS-FL-23",
+      "name": "叠菱绶带 · 直边",
+      "group": "花砖",
+      "metadata": "HS-FL-23/material.json",
+      "preview": "HS-FL-23/preview.webp"
+    },
+    {
+      "id": "HS-FL-24",
+      "name": "叠菱绶带 · 阳角",
+      "group": "花砖",
+      "metadata": "HS-FL-24/material.json",
+      "preview": "HS-FL-24/preview.webp"
+    },
+    {
+      "id": "HS-FL-25",
+      "name": "扇贝鱼鳞 · 场心",
+      "group": "花砖",
+      "metadata": "HS-FL-25/material.json",
+      "preview": "HS-FL-25/preview.webp"
+    },
+    {
+      "id": "HS-FL-26",
+      "name": "扇贝鱼鳞 · 斜排嵌芯",
+      "group": "花砖",
+      "metadata": "HS-FL-26/material.json",
+      "preview": "HS-FL-26/preview.webp"
+    },
+    {
+      "id": "HS-FL-27",
+      "name": "扇贝鱼鳞 · 直边",
+      "group": "花砖",
+      "metadata": "HS-FL-27/material.json",
+      "preview": "HS-FL-27/preview.webp"
+    },
+    {
+      "id": "HS-FL-28",
+      "name": "扇贝鱼鳞 · 阳角",
+      "group": "花砖",
+      "metadata": "HS-FL-28/material.json",
+      "preview": "HS-FL-28/preview.webp"
+    },
+    {
+      "id": "HS-PV-01",
+      "name": "十字方格 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-01/material.json",
+      "preview": "HS-PV-01/preview.webp"
+    },
+    {
+      "id": "HS-PV-02",
+      "name": "十字方格 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-02/material.json",
+      "preview": "HS-PV-02/preview.webp"
+    },
+    {
+      "id": "HS-PV-03",
+      "name": "十字方格 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-03/material.json",
+      "preview": "HS-PV-03/preview.webp"
+    },
+    {
+      "id": "HS-PV-04",
+      "name": "十字方格 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-04/material.json",
+      "preview": "HS-PV-04/preview.webp"
+    },
+    {
+      "id": "HS-PV-05",
+      "name": "半砖跑缝 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-05/material.json",
+      "preview": "HS-PV-05/preview.webp"
+    },
+    {
+      "id": "HS-PV-06",
+      "name": "半砖跑缝 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-06/material.json",
+      "preview": "HS-PV-06/preview.webp"
+    },
+    {
+      "id": "HS-PV-07",
+      "name": "半砖跑缝 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-07/material.json",
+      "preview": "HS-PV-07/preview.webp"
+    },
+    {
+      "id": "HS-PV-08",
+      "name": "半砖跑缝 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-08/material.json",
+      "preview": "HS-PV-08/preview.webp"
+    },
+    {
+      "id": "HS-PV-09",
+      "name": "三分之一错缝 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-09/material.json",
+      "preview": "HS-PV-09/preview.webp"
+    },
+    {
+      "id": "HS-PV-10",
+      "name": "三分之一错缝 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-10/material.json",
+      "preview": "HS-PV-10/preview.webp"
+    },
+    {
+      "id": "HS-PV-11",
+      "name": "三分之一错缝 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-11/material.json",
+      "preview": "HS-PV-11/preview.webp"
+    },
+    {
+      "id": "HS-PV-12",
+      "name": "三分之一错缝 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-12/material.json",
+      "preview": "HS-PV-12/preview.webp"
+    },
+    {
+      "id": "HS-PV-13",
+      "name": "席纹双拼 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-13/material.json",
+      "preview": "HS-PV-13/preview.webp"
+    },
+    {
+      "id": "HS-PV-14",
+      "name": "席纹双拼 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-14/material.json",
+      "preview": "HS-PV-14/preview.webp"
+    },
+    {
+      "id": "HS-PV-15",
+      "name": "席纹双拼 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-15/material.json",
+      "preview": "HS-PV-15/preview.webp"
+    },
+    {
+      "id": "HS-PV-16",
+      "name": "席纹双拼 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-16/material.json",
+      "preview": "HS-PV-16/preview.webp"
+    },
+    {
+      "id": "HS-PV-17",
+      "name": "直角人字 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-17/material.json",
+      "preview": "HS-PV-17/preview.webp"
+    },
+    {
+      "id": "HS-PV-18",
+      "name": "直角人字 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-18/material.json",
+      "preview": "HS-PV-18/preview.webp"
+    },
+    {
+      "id": "HS-PV-19",
+      "name": "直角人字 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-19/material.json",
+      "preview": "HS-PV-19/preview.webp"
+    },
+    {
+      "id": "HS-PV-20",
+      "name": "直角人字 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-20/material.json",
+      "preview": "HS-PV-20/preview.webp"
+    },
+    {
+      "id": "HS-PV-21",
+      "name": "斜铺菱格 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-21/material.json",
+      "preview": "HS-PV-21/preview.webp"
+    },
+    {
+      "id": "HS-PV-22",
+      "name": "斜铺菱格 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-22/material.json",
+      "preview": "HS-PV-22/preview.webp"
+    },
+    {
+      "id": "HS-PV-23",
+      "name": "斜铺菱格 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-23/material.json",
+      "preview": "HS-PV-23/preview.webp"
+    },
+    {
+      "id": "HS-PV-24",
+      "name": "斜铺菱格 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-24/material.json",
+      "preview": "HS-PV-24/preview.webp"
+    },
+    {
+      "id": "HS-PV-25",
+      "name": "六角蜂巢 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-25/material.json",
+      "preview": "HS-PV-25/preview.webp"
+    },
+    {
+      "id": "HS-PV-26",
+      "name": "六角蜂巢 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-26/material.json",
+      "preview": "HS-PV-26/preview.webp"
+    },
+    {
+      "id": "HS-PV-27",
+      "name": "六角蜂巢 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-27/material.json",
+      "preview": "HS-PV-27/preview.webp"
+    },
+    {
+      "id": "HS-PV-28",
+      "name": "六角蜂巢 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-28/material.json",
+      "preview": "HS-PV-28/preview.webp"
+    },
+    {
+      "id": "HS-PV-29",
+      "name": "宽窄交替条铺 · 烧结陶土",
+      "group": "地砖",
+      "metadata": "HS-PV-29/material.json",
+      "preview": "HS-PV-29/preview.webp"
+    },
+    {
+      "id": "HS-PV-30",
+      "name": "宽窄交替条铺 · 细骨料混凝土",
+      "group": "地砖",
+      "metadata": "HS-PV-30/material.json",
+      "preview": "HS-PV-30/preview.webp"
+    },
+    {
+      "id": "HS-PV-31",
+      "name": "宽窄交替条铺 · 锯切砂岩",
+      "group": "地砖",
+      "metadata": "HS-PV-31/material.json",
+      "preview": "HS-PV-31/preview.webp"
+    },
+    {
+      "id": "HS-PV-32",
+      "name": "宽窄交替条铺 · 火烧玄武岩",
+      "group": "地砖",
+      "metadata": "HS-PV-32/material.json",
+      "preview": "HS-PV-32/preview.webp"
+    },
+    {
+      "id": "HS-TC-01",
+      "name": "三条连续导向肋 · 一体压制混凝土",
+      "group": "盲道",
+      "metadata": "HS-TC-01/material.json",
+      "preview": "HS-TC-01/preview.webp"
+    },
+    {
+      "id": "HS-TC-02",
+      "name": "三条连续导向肋 · 石材整雕",
+      "group": "盲道",
+      "metadata": "HS-TC-02/material.json",
+      "preview": "HS-TC-02/preview.webp"
+    },
+    {
+      "id": "HS-TC-03",
+      "name": "三条连续导向肋 · 金属嵌条嵌钉",
+      "group": "盲道",
+      "metadata": "HS-TC-03/material.json",
+      "preview": "HS-TC-03/preview.webp"
+    },
+    {
+      "id": "HS-TC-04",
+      "name": "三条连续导向肋 · 模压烧结陶",
+      "group": "盲道",
+      "metadata": "HS-TC-04/material.json",
+      "preview": "HS-TC-04/preview.webp"
+    },
+    {
+      "id": "HS-TC-05",
+      "name": "四条断续导向肋 · 一体压制混凝土",
+      "group": "盲道",
+      "metadata": "HS-TC-05/material.json",
+      "preview": "HS-TC-05/preview.webp"
+    },
+    {
+      "id": "HS-TC-06",
+      "name": "四条断续导向肋 · 石材整雕",
+      "group": "盲道",
+      "metadata": "HS-TC-06/material.json",
+      "preview": "HS-TC-06/preview.webp"
+    },
+    {
+      "id": "HS-TC-07",
+      "name": "四条断续导向肋 · 金属嵌条嵌钉",
+      "group": "盲道",
+      "metadata": "HS-TC-07/material.json",
+      "preview": "HS-TC-07/preview.webp"
+    },
+    {
+      "id": "HS-TC-08",
+      "name": "四条断续导向肋 · 模压烧结陶",
+      "group": "盲道",
+      "metadata": "HS-TC-08/material.json",
+      "preview": "HS-TC-08/preview.webp"
+    },
+    {
+      "id": "HS-TC-09",
+      "name": "五条窄导向肋 · 一体压制混凝土",
+      "group": "盲道",
+      "metadata": "HS-TC-09/material.json",
+      "preview": "HS-TC-09/preview.webp"
+    },
+    {
+      "id": "HS-TC-10",
+      "name": "五条窄导向肋 · 石材整雕",
+      "group": "盲道",
+      "metadata": "HS-TC-10/material.json",
+      "preview": "HS-TC-10/preview.webp"
+    },
+    {
+      "id": "HS-TC-11",
+      "name": "五条窄导向肋 · 金属嵌条嵌钉",
+      "group": "盲道",
+      "metadata": "HS-TC-11/material.json",
+      "preview": "HS-TC-11/preview.webp"
+    },
+    {
+      "id": "HS-TC-12",
+      "name": "五条窄导向肋 · 模压烧结陶",
+      "group": "盲道",
+      "metadata": "HS-TC-12/material.json",
+      "preview": "HS-TC-12/preview.webp"
+    },
+    {
+      "id": "HS-TC-13",
+      "name": "方阵提示圆点 · 一体压制混凝土",
+      "group": "盲道",
+      "metadata": "HS-TC-13/material.json",
+      "preview": "HS-TC-13/preview.webp"
+    },
+    {
+      "id": "HS-TC-14",
+      "name": "方阵提示圆点 · 石材整雕",
+      "group": "盲道",
+      "metadata": "HS-TC-14/material.json",
+      "preview": "HS-TC-14/preview.webp"
+    },
+    {
+      "id": "HS-TC-15",
+      "name": "方阵提示圆点 · 金属嵌条嵌钉",
+      "group": "盲道",
+      "metadata": "HS-TC-15/material.json",
+      "preview": "HS-TC-15/preview.webp"
+    },
+    {
+      "id": "HS-TC-16",
+      "name": "方阵提示圆点 · 模压烧结陶",
+      "group": "盲道",
+      "metadata": "HS-TC-16/material.json",
+      "preview": "HS-TC-16/preview.webp"
+    },
+    {
+      "id": "HS-TC-17",
+      "name": "错列提示圆点 · 一体压制混凝土",
+      "group": "盲道",
+      "metadata": "HS-TC-17/material.json",
+      "preview": "HS-TC-17/preview.webp"
+    },
+    {
+      "id": "HS-TC-18",
+      "name": "错列提示圆点 · 石材整雕",
+      "group": "盲道",
+      "metadata": "HS-TC-18/material.json",
+      "preview": "HS-TC-18/preview.webp"
+    },
+    {
+      "id": "HS-TC-19",
+      "name": "错列提示圆点 · 金属嵌条嵌钉",
+      "group": "盲道",
+      "metadata": "HS-TC-19/material.json",
+      "preview": "HS-TC-19/preview.webp"
+    },
+    {
+      "id": "HS-TC-20",
+      "name": "错列提示圆点 · 模压烧结陶",
+      "group": "盲道",
+      "metadata": "HS-TC-20/material.json",
+      "preview": "HS-TC-20/preview.webp"
+    },
+    {
+      "id": "HS-GR-01",
+      "name": "压实细砂 · 均匀细铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-01/material.json",
+      "preview": "HS-GR-01/preview.webp"
+    },
+    {
+      "id": "HS-GR-02",
+      "name": "压实细砂 · 粗细混铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-02/material.json",
+      "preview": "HS-GR-02/preview.webp"
+    },
+    {
+      "id": "HS-GR-03",
+      "name": "压实细砂 · 粒簇散置",
+      "group": "沙砾",
+      "metadata": "HS-GR-03/material.json",
+      "preview": "HS-GR-03/preview.webp"
+    },
+    {
+      "id": "HS-GR-04",
+      "name": "压实细砂 · 分带过渡",
+      "group": "沙砾",
+      "metadata": "HS-GR-04/material.json",
+      "preview": "HS-GR-04/preview.webp"
+    },
+    {
+      "id": "HS-GR-05",
+      "name": "棱角碎砾 · 均匀细铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-05/material.json",
+      "preview": "HS-GR-05/preview.webp"
+    },
+    {
+      "id": "HS-GR-06",
+      "name": "棱角碎砾 · 粗细混铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-06/material.json",
+      "preview": "HS-GR-06/preview.webp"
+    },
+    {
+      "id": "HS-GR-07",
+      "name": "棱角碎砾 · 粒簇散置",
+      "group": "沙砾",
+      "metadata": "HS-GR-07/material.json",
+      "preview": "HS-GR-07/preview.webp"
+    },
+    {
+      "id": "HS-GR-08",
+      "name": "棱角碎砾 · 分带过渡",
+      "group": "沙砾",
+      "metadata": "HS-GR-08/material.json",
+      "preview": "HS-GR-08/preview.webp"
+    },
+    {
+      "id": "HS-GR-09",
+      "name": "石屑级配 · 均匀细铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-09/material.json",
+      "preview": "HS-GR-09/preview.webp"
+    },
+    {
+      "id": "HS-GR-10",
+      "name": "石屑级配 · 粗细混铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-10/material.json",
+      "preview": "HS-GR-10/preview.webp"
+    },
+    {
+      "id": "HS-GR-11",
+      "name": "石屑级配 · 粒簇散置",
+      "group": "沙砾",
+      "metadata": "HS-GR-11/material.json",
+      "preview": "HS-GR-11/preview.webp"
+    },
+    {
+      "id": "HS-GR-12",
+      "name": "石屑级配 · 分带过渡",
+      "group": "沙砾",
+      "metadata": "HS-GR-12/material.json",
+      "preview": "HS-GR-12/preview.webp"
+    },
+    {
+      "id": "HS-GR-13",
+      "name": "水洗圆砾 · 均匀细铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-13/material.json",
+      "preview": "HS-GR-13/preview.webp"
+    },
+    {
+      "id": "HS-GR-14",
+      "name": "水洗圆砾 · 粗细混铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-14/material.json",
+      "preview": "HS-GR-14/preview.webp"
+    },
+    {
+      "id": "HS-GR-15",
+      "name": "水洗圆砾 · 粒簇散置",
+      "group": "沙砾",
+      "metadata": "HS-GR-15/material.json",
+      "preview": "HS-GR-15/preview.webp"
+    },
+    {
+      "id": "HS-GR-16",
+      "name": "水洗圆砾 · 分带过渡",
+      "group": "沙砾",
+      "metadata": "HS-GR-16/material.json",
+      "preview": "HS-GR-16/preview.webp"
+    },
+    {
+      "id": "HS-GR-17",
+      "name": "胶结露骨料 · 均匀细铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-17/material.json",
+      "preview": "HS-GR-17/preview.webp"
+    },
+    {
+      "id": "HS-GR-18",
+      "name": "胶结露骨料 · 粗细混铺",
+      "group": "沙砾",
+      "metadata": "HS-GR-18/material.json",
+      "preview": "HS-GR-18/preview.webp"
+    },
+    {
+      "id": "HS-GR-19",
+      "name": "胶结露骨料 · 粒簇散置",
+      "group": "沙砾",
+      "metadata": "HS-GR-19/material.json",
+      "preview": "HS-GR-19/preview.webp"
+    },
+    {
+      "id": "HS-GR-20",
+      "name": "胶结露骨料 · 分带过渡",
+      "group": "沙砾",
+      "metadata": "HS-GR-20/material.json",
+      "preview": "HS-GR-20/preview.webp"
+    },
+    {
+      "id": "HS-PB-01",
+      "name": "顺向立铺 · 长卵密嵌",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-01/material.json",
+      "preview": "HS-PB-01/preview.webp"
+    },
+    {
+      "id": "HS-PB-02",
+      "name": "顺向立铺 · 扁石宽缝",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-02/material.json",
+      "preview": "HS-PB-02/preview.webp"
+    },
+    {
+      "id": "HS-PB-03",
+      "name": "顺向立铺 · 黑白嵌花",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-03/material.json",
+      "preview": "HS-PB-03/preview.webp"
+    },
+    {
+      "id": "HS-PB-04",
+      "name": "顺向立铺 · 小卵细拼",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-04/material.json",
+      "preview": "HS-PB-04/preview.webp"
+    },
+    {
+      "id": "HS-PB-05",
+      "name": "曲流水纹 · 长卵密嵌",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-05/material.json",
+      "preview": "HS-PB-05/preview.webp"
+    },
+    {
+      "id": "HS-PB-06",
+      "name": "曲流水纹 · 扁石宽缝",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-06/material.json",
+      "preview": "HS-PB-06/preview.webp"
+    },
+    {
+      "id": "HS-PB-07",
+      "name": "曲流水纹 · 黑白嵌花",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-07/material.json",
+      "preview": "HS-PB-07/preview.webp"
+    },
+    {
+      "id": "HS-PB-08",
+      "name": "曲流水纹 · 小卵细拼",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-08/material.json",
+      "preview": "HS-PB-08/preview.webp"
+    },
+    {
+      "id": "HS-PB-09",
+      "name": "人字交织 · 长卵密嵌",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-09/material.json",
+      "preview": "HS-PB-09/preview.webp"
+    },
+    {
+      "id": "HS-PB-10",
+      "name": "人字交织 · 扁石宽缝",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-10/material.json",
+      "preview": "HS-PB-10/preview.webp"
+    },
+    {
+      "id": "HS-PB-11",
+      "name": "人字交织 · 黑白嵌花",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-11/material.json",
+      "preview": "HS-PB-11/preview.webp"
+    },
+    {
+      "id": "HS-PB-12",
+      "name": "人字交织 · 小卵细拼",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-12/material.json",
+      "preview": "HS-PB-12/preview.webp"
+    },
+    {
+      "id": "HS-PB-13",
+      "name": "中心团花 · 长卵密嵌",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-13/material.json",
+      "preview": "HS-PB-13/preview.webp"
+    },
+    {
+      "id": "HS-PB-14",
+      "name": "中心团花 · 扁石宽缝",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-14/material.json",
+      "preview": "HS-PB-14/preview.webp"
+    },
+    {
+      "id": "HS-PB-15",
+      "name": "中心团花 · 黑白嵌花",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-15/material.json",
+      "preview": "HS-PB-15/preview.webp"
+    },
+    {
+      "id": "HS-PB-16",
+      "name": "中心团花 · 小卵细拼",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-16/material.json",
+      "preview": "HS-PB-16/preview.webp"
+    },
+    {
+      "id": "HS-PB-17",
+      "name": "扇鳞弧铺 · 长卵密嵌",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-17/material.json",
+      "preview": "HS-PB-17/preview.webp"
+    },
+    {
+      "id": "HS-PB-18",
+      "name": "扇鳞弧铺 · 扁石宽缝",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-18/material.json",
+      "preview": "HS-PB-18/preview.webp"
+    },
+    {
+      "id": "HS-PB-19",
+      "name": "扇鳞弧铺 · 黑白嵌花",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-19/material.json",
+      "preview": "HS-PB-19/preview.webp"
+    },
+    {
+      "id": "HS-PB-20",
+      "name": "扇鳞弧铺 · 小卵细拼",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-20/material.json",
+      "preview": "HS-PB-20/preview.webp"
+    },
+    {
+      "id": "HS-PB-21",
+      "name": "同心环带 · 长卵密嵌",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-21/material.json",
+      "preview": "HS-PB-21/preview.webp"
+    },
+    {
+      "id": "HS-PB-22",
+      "name": "同心环带 · 扁石宽缝",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-22/material.json",
+      "preview": "HS-PB-22/preview.webp"
+    },
+    {
+      "id": "HS-PB-23",
+      "name": "同心环带 · 黑白嵌花",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-23/material.json",
+      "preview": "HS-PB-23/preview.webp"
+    },
+    {
+      "id": "HS-PB-24",
+      "name": "同心环带 · 小卵细拼",
+      "group": "鹅卵石路",
+      "metadata": "HS-PB-24/material.json",
+      "preview": "HS-PB-24/preview.webp"
+    },
+    {
+      "id": "HS-ST-01",
+      "name": "冰裂拼石 · 荔枝面花岗岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-01/material.json",
+      "preview": "HS-ST-01/preview.webp"
+    },
+    {
+      "id": "HS-ST-02",
+      "name": "冰裂拼石 · 层理板岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-02/material.json",
+      "preview": "HS-ST-02/preview.webp"
+    },
+    {
+      "id": "HS-ST-03",
+      "name": "冰裂拼石 · 细凿石灰岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-03/material.json",
+      "preview": "HS-ST-03/preview.webp"
+    },
+    {
+      "id": "HS-ST-04",
+      "name": "冰裂拼石 · 露砂再生石",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-04/material.json",
+      "preview": "HS-ST-04/preview.webp"
+    },
+    {
+      "id": "HS-ST-05",
+      "name": "长短条板 · 荔枝面花岗岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-05/material.json",
+      "preview": "HS-ST-05/preview.webp"
+    },
+    {
+      "id": "HS-ST-06",
+      "name": "长短条板 · 层理板岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-06/material.json",
+      "preview": "HS-ST-06/preview.webp"
+    },
+    {
+      "id": "HS-ST-07",
+      "name": "长短条板 · 细凿石灰岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-07/material.json",
+      "preview": "HS-ST-07/preview.webp"
+    },
+    {
+      "id": "HS-ST-08",
+      "name": "长短条板 · 露砂再生石",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-08/material.json",
+      "preview": "HS-ST-08/preview.webp"
+    },
+    {
+      "id": "HS-ST-09",
+      "name": "嵌角八边板 · 荔枝面花岗岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-09/material.json",
+      "preview": "HS-ST-09/preview.webp"
+    },
+    {
+      "id": "HS-ST-10",
+      "name": "嵌角八边板 · 层理板岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-10/material.json",
+      "preview": "HS-ST-10/preview.webp"
+    },
+    {
+      "id": "HS-ST-11",
+      "name": "嵌角八边板 · 细凿石灰岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-11/material.json",
+      "preview": "HS-ST-11/preview.webp"
+    },
+    {
+      "id": "HS-ST-12",
+      "name": "嵌角八边板 · 露砂再生石",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-12/material.json",
+      "preview": "HS-ST-12/preview.webp"
+    },
+    {
+      "id": "HS-ST-13",
+      "name": "宽缝透水小方石 · 荔枝面花岗岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-13/material.json",
+      "preview": "HS-ST-13/preview.webp"
+    },
+    {
+      "id": "HS-ST-14",
+      "name": "宽缝透水小方石 · 层理板岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-14/material.json",
+      "preview": "HS-ST-14/preview.webp"
+    },
+    {
+      "id": "HS-ST-15",
+      "name": "宽缝透水小方石 · 细凿石灰岩",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-15/material.json",
+      "preview": "HS-ST-15/preview.webp"
+    },
+    {
+      "id": "HS-ST-16",
+      "name": "宽缝透水小方石 · 露砂再生石",
+      "group": "石板与透水铺面",
+      "metadata": "HS-ST-16/material.json",
+      "preview": "HS-ST-16/preview.webp"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-26",
+  "name_zh": "六角蜂巢 · 细骨料混凝土",
+  "family": "地砖",
+  "pattern": "六角蜂巢",
+  "finish": "细骨料混凝土",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.625,
+    0.533
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "94e82a9ea2c3c216fbd36336e9cbe738c7fb0fb7db1fed37f923b895794633d0",
+    "normal.png": "d39ec624fae2609165007c18b7b0f3b2eba22d92cd5829ae6034af1a45ca5d67",
+    "orm.png": "ab468a6a85d3533855d235d46bc6adb23d36ff11420142777f37a5e6bdcb7f58",
+    "height.png": "b7cea771573d7203640efcc078a1b821cafacb7c20b5146399e0ccedc4d91b0a"
+  }
+}

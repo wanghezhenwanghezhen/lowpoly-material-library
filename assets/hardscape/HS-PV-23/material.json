@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-23",
+  "name_zh": "斜铺菱格 · 锯切砂岩",
+  "family": "地砖",
+  "pattern": "斜铺菱格",
+  "finish": "锯切砂岩",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.621,
+    0.418
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "f3fd37c6c7b502597c35ace746ef8fcd6fa1c282da9809bad18fbc4aacfaf0b2",
+    "normal.png": "9cee1c0824b6363b642acfbace6738a139b73f0b6ace13242eff4b110e24e8cb",
+    "orm.png": "875770f16ac3592ed3ce277c251e71e0a0db1f294d04cf7ca9ae9320e3bb0350",
+    "height.png": "5204483ee7717132e07a9a5fbaa4bb1975508688683cfed8267943efaa0f7076"
+  }
+}

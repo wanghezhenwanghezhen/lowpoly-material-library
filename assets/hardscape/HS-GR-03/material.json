@@ -1,0 +1,34 @@
+{
+  "id": "HS-GR-03",
+  "name_zh": "压实细砂 · 粒簇散置",
+  "family": "沙砾",
+  "pattern": "压实细砂",
+  "finish": "粒簇散置",
+  "description": "按粒径、粒形和覆盖率铺设，基质从石粒间露出。",
+  "physical_repeat_mm": [
+    160,
+    160
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.17,
+    1.414
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "78be3cfbb2fdebcdade9ae1c661af4d2d73f2ae21e6c034177e161b20381ca98",
+    "normal.png": "64cacfec335ef12d0904623092ffdca0ec82f569b7b411fae00eac05429b22b7",
+    "orm.png": "45a53c126562f0a91668f48a76aabfce6547d05b203c9d2abe9b5d5427509d34",
+    "height.png": "5976cc14ebc4a2e56abbe5459faa4ff0d0fd6bf77b2d69b3fde2d9912421e443"
+  }
+}

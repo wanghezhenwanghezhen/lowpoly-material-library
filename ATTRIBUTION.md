@@ -4,6 +4,8 @@
 
 | 文件范围 | 来源和权利范围 | 许可 |
 |---|---|---|
+| `assets/hardscape/*.py` | 原创铺地图案、石粒分布、PBR 生成与检查程序 | [Apache-2.0](LICENSE) |
+| `assets/hardscape/` 的图像、JSON 与文档 | 原创程序生成的铺地纹样、四通道资料、试样和目录 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | `tools/*.py` | 为本库编写的检索、校验、程序制图、GLB 建模和渲染代码 | [Apache-2.0](LICENSE) |
 | `assets/paving/*.py` | 项目铺地套件的程序制图与验证代码 | [Apache-2.0](LICENSE) |
 | `contracts/paving/**/*.py` | 铺地材质接缝、图像剖面和版本检查程序，以及可重复的合成测试 | [Apache-2.0](LICENSE) |

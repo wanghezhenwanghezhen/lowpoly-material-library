@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-11",
+  "name_zh": "五条窄导向肋 · 金属嵌条嵌钉",
+  "family": "盲道",
+  "pattern": "五条窄导向肋",
+  "finish": "金属嵌条嵌钉",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右、V 向上；连续导向肋沿 V",
+  "height_range_mm": [
+    -1.631,
+    4.939
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "46a942155859b68398594fa030eed1bc45a0807b92a98d2e398a907349085ed8",
+    "normal.png": "f8f5ca154bf4ee9ddceee5e93d9d3ed75a3faf2142fbdcba4d894a2347f2876d",
+    "orm.png": "19adfede1c625b860621e3d309b4dbfedeb42419d3384f8d6d8d97336d784705",
+    "height.png": "5b8c3bf534ca72774e6532a3efe1b30d1567f6d58e47d8b70fc1314541a161db"
+  }
+}

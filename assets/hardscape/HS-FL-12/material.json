@@ -1,0 +1,34 @@
+{
+  "id": "HS-FL-12",
+  "name_zh": "双环钱纹 · 阳角",
+  "family": "花砖",
+  "pattern": "双环钱纹",
+  "finish": "阳角",
+  "description": "图案由通体色层分区，砖边与灰缝独立。",
+  "physical_repeat_mm": [
+    320,
+    320
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北；西北阳角，东、南端可接同纹直边",
+  "height_range_mm": [
+    0.0,
+    1.6
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "909c7ac130040da56ded087bcce218a1efe71b71a11c841072e001be39e35eeb",
+    "normal.png": "5492e8be100b83555e185a3aa2646cbfbc90b21b28d58393d066038e6f076108",
+    "orm.png": "bf914bb9c07509123c571c4fcdd6db132e008bf133738c90d0915e9c7a5c2006",
+    "height.png": "81414939fca9a253b34432243e9970c59a60a0fbf73c1b90b5d6127ab4aedb16"
+  }
+}

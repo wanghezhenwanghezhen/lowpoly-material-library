@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-03",
+  "name_zh": "顺向立铺 · 黑白嵌花",
+  "family": "鹅卵石路",
+  "pattern": "顺向立铺",
+  "finish": "黑白嵌花",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    4.714
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "55b4fdba1954534072378f789be16708c6776aa63d483bc40461fb09ad4c5b71",
+    "normal.png": "57cfd4a13c9b81001865111c7fb9e431ab77f02ad8f8416c8b3f11ea8e34215a",
+    "orm.png": "38602e7572590aa0935f63aa34ca0faa9920e8a8315e8e54570e671ff474cc62",
+    "height.png": "2ae4d8d163cf9296d8adb35c50d1886563b3226499b0a893422f29ae6937b264"
+  }
+}

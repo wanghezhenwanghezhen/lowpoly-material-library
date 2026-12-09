@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-13",
+  "name_zh": "方阵提示圆点 · 一体压制混凝土",
+  "family": "盲道",
+  "pattern": "方阵提示圆点",
+  "finish": "一体压制混凝土",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -1.635,
+    4.537
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "92111c9efb9aa336fa9dca4516e60805970bf63fabae9506244c1af2dc91930c",
+    "normal.png": "952329961080f70a444eeafde1efc29c93169bae457635ba414c258002647f53",
+    "orm.png": "04ababf821aebe744194ee9fd219498cbc3ca1ee0bf1e95bb70bb6fcdcb2f7bc",
+    "height.png": "5efd57ca384c6fe7dde7379827ed91a9b8d2cf135520205a971fa42cfeac3ab9"
+  }
+}

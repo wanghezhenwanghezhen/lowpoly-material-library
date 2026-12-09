@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-12",
+  "name_zh": "五条窄导向肋 · 模压烧结陶",
+  "family": "盲道",
+  "pattern": "五条窄导向肋",
+  "finish": "模压烧结陶",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右、V 向上；连续导向肋沿 V",
+  "height_range_mm": [
+    -1.633,
+    4.339
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "ba9de4339ce2146a63138f31cbb4d32d645c6c7f88522ebcc04efbb5fe4fe696",
+    "normal.png": "ec34cc633c018608570526573f8980ceea7285dd1e1b34cc0075e9cf780147d8",
+    "orm.png": "bcd475fc05f9f794832c79a32dffe1189a6dc6b4a4f602e3efe23935069811ff",
+    "height.png": "76d2aa9f9b150233590b82f9a1afd58821e3f7309b0da727e0be28c32036d95c"
+  }
+}

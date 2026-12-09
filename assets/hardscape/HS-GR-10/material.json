@@ -1,0 +1,34 @@
+{
+  "id": "HS-GR-10",
+  "name_zh": "石屑级配 · 粗细混铺",
+  "family": "沙砾",
+  "pattern": "石屑级配",
+  "finish": "粗细混铺",
+  "description": "按粒径、粒形和覆盖率铺设，基质从石粒间露出。",
+  "physical_repeat_mm": [
+    280,
+    280
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.118,
+    3.778
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "70ec35bbbfeba0da762b2140a0be20d02623084ea381a5658d5dd14fe1e1bcb3",
+    "normal.png": "93ffca6c58ba34a1e7cfea8332265b90e731b0ab47e3afa0dc160436459fdb14",
+    "orm.png": "a0ea99d7dd050c8a081c5d9fa28bc6990ef1211a24a935a20db9ce49d43b775b",
+    "height.png": "8bf0920e98a763ad4f89b79a258a1ba715d29bb7fc95dda21b42c21325062800"
+  }
+}

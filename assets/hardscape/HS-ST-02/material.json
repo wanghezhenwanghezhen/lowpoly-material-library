@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-02",
+  "name_zh": "冰裂拼石 · 层理板岩",
+  "family": "石板与透水铺面",
+  "pattern": "冰裂拼石",
+  "finish": "层理板岩",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.619,
+    0.503
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "b368246d5ba4b2abd5ea75a29625daa6f61b912b50ee496878f470bba56deaa2",
+    "normal.png": "a7b19285d79d8754edb8530ab799eee1eaf194c0ad9b5068f7dd2a4426879025",
+    "orm.png": "db0fbc39caa142e906e0df3b178069d82cb2306d980c15c8c10922e286e2a70a",
+    "height.png": "34e22aae77d4ba9cb56684dc120c5215250fba6b0c8dd25faa2780e0bf0e9a98"
+  }
+}

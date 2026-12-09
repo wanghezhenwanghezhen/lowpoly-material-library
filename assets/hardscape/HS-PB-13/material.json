@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-13",
+  "name_zh": "中心团花 · 长卵密嵌",
+  "family": "鹅卵石路",
+  "pattern": "中心团花",
+  "finish": "长卵密嵌",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    5.324
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "0c03d1b03513f4b59a296e9b093b51a70a2e688a7d034d9b4998957334da735d",
+    "normal.png": "d7b4c4653e7747b54d47d750b77178838974ffa8ee08b3774c77919e13d63063",
+    "orm.png": "c236fa066d7e7fbc14f18f3b3cefc3002fb7dfadf56b78a6a6b1c874bd47992d",
+    "height.png": "a0249108fda742acdca43d1cf4b3a91cb0ec1bc77f23bfbc46dca9c2a88358fd"
+  }
+}

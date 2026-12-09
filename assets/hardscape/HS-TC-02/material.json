@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-02",
+  "name_zh": "三条连续导向肋 · 石材整雕",
+  "family": "盲道",
+  "pattern": "三条连续导向肋",
+  "finish": "石材整雕",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右、V 向上；连续导向肋沿 V",
+  "height_range_mm": [
+    -1.717,
+    4.217
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "51948dc18a819612b9c1dfbfaeb2717aa752a379276e8ee69355629434d97ff9",
+    "normal.png": "b95a6e88158cdff002140b0e9d79c8321646b5345ea817f0883f11fdfd473945",
+    "orm.png": "06acd1f8f31b1d0d2da51734310a8132e0cf834227c73cae197ea6b9c3c3befa",
+    "height.png": "60ff31eacfa2dfcec70aef8c6ed8b9e3e7e90616b2ec4a03e47606aa60ab0f02"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-14",
+  "name_zh": "中心团花 · 扁石宽缝",
+  "family": "鹅卵石路",
+  "pattern": "中心团花",
+  "finish": "扁石宽缝",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    4.12
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "900679f081e2143464a27347fcd50cbf240aa363cf63c844840d951e32654674",
+    "normal.png": "df46a767775b92f970cfaeb66eb7589329f02089637067dbfd62195a34a2d252",
+    "orm.png": "d2a82286fe5f9fa600d8ef4fde0b1024f1cce21dd51f523de326950989cfed91",
+    "height.png": "4d0f715bb5a019dce8da38a3fb712be931ea3e7325e85b87b261d617211a5f0d"
+  }
+}

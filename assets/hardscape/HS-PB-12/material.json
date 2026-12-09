@@ -1,0 +1,34 @@
+{
+  "id": "HS-PB-12",
+  "name_zh": "人字交织 · 小卵细拼",
+  "family": "鹅卵石路",
+  "pattern": "人字交织",
+  "finish": "小卵细拼",
+  "description": "按纹样组织石粒长轴与配石，石间保留砂浆底。",
+  "physical_repeat_mm": [
+    600,
+    600
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.13,
+    3.425
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "2f1059944f756f7e86ca761182a410468347b4a05654f1041b7b7534f3d73d3e",
+    "normal.png": "aa955f4098089f13cb8af618451f067a9d4ebcfbe2b0f83db1f8a3fb16e586b1",
+    "orm.png": "9ec0274c8e08f157a3beaa50c11202403ac7a50d6625b6e0951fcd99c4d07ab9",
+    "height.png": "4c436df0ef9d4ccb2bbdddb2cac77723148d8943682c07fda340fffd28fd786b"
+  }
+}

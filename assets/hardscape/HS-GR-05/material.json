@@ -1,0 +1,34 @@
+{
+  "id": "HS-GR-05",
+  "name_zh": "棱角碎砾 · 均匀细铺",
+  "family": "沙砾",
+  "pattern": "棱角碎砾",
+  "finish": "均匀细铺",
+  "description": "按粒径、粒形和覆盖率铺设，基质从石粒间露出。",
+  "physical_repeat_mm": [
+    280,
+    280
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -0.09,
+    5.123
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "1ff572ab149f84a1a5072d5cac53943c71924c0431b21deaf84bc15d0942ffb4",
+    "normal.png": "d79ab9e831d08efc5d970a0ac9805c1f11793b81504430823e1cc446c6109e94",
+    "orm.png": "307d98f30b73997e85af4a02d6bce22f768eab48cc66670b5ee187ea39e84d40",
+    "height.png": "8e2e29dac7c9644a68c49566749c3ee1e93304e619be9d4b9650d1297a213f62"
+  }
+}

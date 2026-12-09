@@ -1,0 +1,34 @@
+{
+  "id": "HS-ST-06",
+  "name_zh": "长短条板 · 层理板岩",
+  "family": "石板与透水铺面",
+  "pattern": "长短条板",
+  "finish": "层理板岩",
+  "description": "保持石板净边和接缝；宽缝组以细粒填充。",
+  "physical_repeat_mm": [
+    1000,
+    1000
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.618,
+    0.51
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "2ce777f38e405f0e736cfc33b8e2fbae3adfd7b97189903b2659deacca5d9c4e",
+    "normal.png": "7a16e06e038a94866b5786b865a859f74aea151db5200fd27b4988ba8dc2daef",
+    "orm.png": "f32d7a2c6dc6e7513a5221546db91605d51d8a68853405dc89ec09800fac945f",
+    "height.png": "439b424eaa397d70ae297c2d2b9cbd857ae2b3d64e326f389e6e344d03eea6c7"
+  }
+}

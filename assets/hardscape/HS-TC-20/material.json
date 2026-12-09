@@ -1,0 +1,34 @@
+{
+  "id": "HS-TC-20",
+  "name_zh": "错列提示圆点 · 模压烧结陶",
+  "family": "盲道",
+  "pattern": "错列提示圆点",
+  "finish": "模压烧结陶",
+  "description": "沿 V 轴布置导向肋；提示板使用圆点阵列。尺寸用于游戏材质试样。",
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -1.633,
+    4.338
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "4634a801b98c05e47d4b1db6561175aeeb2efe82893054d70e5227877f6192fa",
+    "normal.png": "0754e611b2502a8f72f8be621438a7ebe20d08220ffe7543f2df39adeca65a6a",
+    "orm.png": "b7fb0a991e43fe08c80d87623b3a962e796f9a6f3216d60653fd2dbe300eb1d6",
+    "height.png": "1c3623f88516f3c84e5f35ee7d26b9a9c2935e96d8aa920393c57cf59b79fa3d"
+  }
+}

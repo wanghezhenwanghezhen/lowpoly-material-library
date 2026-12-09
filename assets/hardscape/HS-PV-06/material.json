@@ -1,0 +1,34 @@
+{
+  "id": "HS-PV-06",
+  "name_zh": "半砖跑缝 · 细骨料混凝土",
+  "family": "地砖",
+  "pattern": "半砖跑缝",
+  "finish": "细骨料混凝土",
+  "description": "按模数排砖，以铺缝和面层加工控制近景。",
+  "physical_repeat_mm": [
+    960,
+    960
+  ],
+  "resolution_px": [
+    384,
+    384
+  ],
+  "uv": "U 向右，V 向上；图像上方为北",
+  "height_range_mm": [
+    -3.619,
+    0.51
+  ],
+  "height_decode_mm": "low + uint16 / 65535 * (high - low)",
+  "normal": "tangent-space OpenGL +Y, linear",
+  "basecolor": "sRGB",
+  "orm": "linear: R AO, G roughness, B metalness",
+  "relief_type": "heightfield",
+  "preview": "fixed NW light, CPU shading",
+  "status": "art_review_candidate",
+  "maps_sha256": {
+    "basecolor.png": "5c69aa2165d8cc3c02956e7cd0ee3e7c391fce21c2ab33a9b304d4687a57705e",
+    "normal.png": "8ece98b99e840b94b4b8ad7d952a6882a8c6aae556fc40cf37772108c346f3ea",
+    "orm.png": "4bcdfe170107d45c7040063fcd15bbb5d34bc99c8a19187dd121bc4440dd72da",
+    "height.png": "74c0ac2a2055b85880b2cd03843976725b53361f6b1d118140982c7d10378c95"
+  }
+}
