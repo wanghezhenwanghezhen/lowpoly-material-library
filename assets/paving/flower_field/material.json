@@ -1,0 +1,34 @@
+{
+  "id": "flower_field",
+  "name_zh": "水泥花砖·四叶场心",
+  "resolution_px": [
+    768,
+    768
+  ],
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "texel_density_px_m": [
+    2560.0,
+    2560.0
+  ],
+  "uv": "顶视北上，四边中心均接FG",
+  "height_range_mm": [
+    -0.475,
+    0.475
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 0.95",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 154,
+  "maps_sha256": {
+    "basecolor.png": "a26f0749eef75e9c1433adace07faf468b06f4d23d03c62737b380291eefd1cd",
+    "height.png": "b2ecdc3ffb8e3a2808a5d0f66c4dc8bae11e57ff94db926b320d22297ccd1f51",
+    "normal.png": "dcbe95177b6d282b7aa711c0a535c9bfeba0a3b59781a8f7dc8b71eb716c631a",
+    "orm.png": "9bc61a689fdda55b008bcd6df739cd8fac85a3a90c143391e5e74676450ef857"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "metal",
+  "name_zh": "深色细拉丝折板",
+  "resolution_px": [
+    1024,
+    512
+  ],
+  "physical_repeat_mm": [
+    400,
+    200
+  ],
+  "texel_density_px_m": [
+    2560.0,
+    2560.0
+  ],
+  "uv": "U沿折板长度、拉丝方向；折边分别展开",
+  "height_range_mm": [
+    -0.115,
+    0.115
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 0.23",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 181,
+  "maps_sha256": {
+    "basecolor.png": "655c823934ae28c61dfc1c22a1c334b9afa35a7cefdabbe6e288bbc97cdad9bf",
+    "height.png": "9c79b1ee26ee63c3676c955c33ee2a7e8f755df49f99154e3937f9e414bf3059",
+    "normal.png": "a5ab0eeef1b0fd7dcb3c3b83ce9c00863f916bdd42fd3254724f069fd14f2ba5",
+    "orm.png": "8b83c67154f63fbcb16d3c7f677cd31ea23fe4bf22bf0312ae5b97a73c4da6a6"
+  }
+}

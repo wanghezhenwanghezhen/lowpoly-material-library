@@ -1,0 +1,34 @@
+{
+  "id": "flower_corner",
+  "name_zh": "水泥花砖·西北阳角",
+  "resolution_px": [
+    768,
+    768
+  ],
+  "physical_repeat_mm": [
+    300,
+    300
+  ],
+  "texel_density_px_m": [
+    2560.0,
+    2560.0
+  ],
+  "uv": "顶视外边北、西，东和南接BR",
+  "height_range_mm": [
+    -0.475,
+    0.475
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 0.95",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 156,
+  "maps_sha256": {
+    "basecolor.png": "7cfc8351aa7db7669e6eb13d62e279acebbaa4f53386d471da77c92967b85d29",
+    "height.png": "2dec9dfe6e0b49f8f61d1086623e14164be0d6e613ea1650f94db674af027295",
+    "normal.png": "0d41494329534eb46443a3e9afad093f9b5a5ceef6e9f2ab160090fa8c55ac39",
+    "orm.png": "652cdd39df78a15687d22e5e2c20a5f723510e66ce111f429e185d680f382b4b"
+  }
+}

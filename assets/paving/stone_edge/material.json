@@ -1,0 +1,34 @@
+{
+  "id": "stone_edge",
+  "name_zh": "深灰凿纹花岗岩",
+  "resolution_px": [
+    1024,
+    512
+  ],
+  "physical_repeat_mm": [
+    600,
+    300
+  ],
+  "texel_density_px_m": [
+    1706.67,
+    1706.67
+  ],
+  "uv": "U沿边带长度，细凿纹横向分层",
+  "height_range_mm": [
+    -1.3,
+    1.3
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 2.6",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 102,
+  "maps_sha256": {
+    "basecolor.png": "dbdde165195232f01cb575f96ff16977faa74b92164494a59350cca8a6872217",
+    "height.png": "4f16d100d63e956a68e22ff4b643e30127470ebee02304d051da3ffe91736efc",
+    "normal.png": "c1d0c8ae8903d8d9436938b5ada08c1426ad9ae47ef2ca97deb3068e3c2d2add",
+    "orm.png": "0dfb9f5c75885a484265622014980fb2fed1b01573d15aae3fe483cf88ca20f4"
+  }
+}

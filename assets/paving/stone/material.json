@@ -1,0 +1,34 @@
+{
+  "id": "stone",
+  "name_zh": "细粒火烧花岗岩",
+  "resolution_px": [
+    1024,
+    512
+  ],
+  "physical_repeat_mm": [
+    600,
+    300
+  ],
+  "texel_density_px_m": [
+    1706.67,
+    1706.67
+  ],
+  "uv": "顶面与长边同向，U沿长边",
+  "height_range_mm": [
+    -1.0,
+    1.0
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 2.0",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 101,
+  "maps_sha256": {
+    "basecolor.png": "4492b7b141d650420ae73ddb0fc59b6e9db1dec77b712ca6135e3f8e246cb057",
+    "height.png": "a01eb765f3f87cb03c8a4c75140f1014ae68e47154f301873fd4cc38db1fe04e",
+    "normal.png": "d91d48ece860314bd9b2884e60fa9e34eaf05aa6d4b13ffb22f6466989891e60",
+    "orm.png": "f17458f5c326b1f8dedcff410e125b8dad86d73b78f23e21ec4d53a59f7e3137"
+  }
+}

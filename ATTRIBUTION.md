@@ -1,0 +1,16 @@
+# 许可和来源
+
+署名使用 **lowpoly-material-library contributors**。引用时附材质 ID、[原库地址](https://github.com/wanghezhenwanghezhen/lowpoly-material-library)、相应许可和修改说明。例如「M-009 跑缝低反差铺砖，lowpoly-material-library contributors，CC BY 4.0，已调整粗糙度及底色」。
+
+| 文件范围 | 来源和权利范围 | 许可 |
+|---|---|---|
+| `tools/*.py` | 为本库编写的检索、校验、程序制图、GLB 建模和渲染代码 | [Apache-2.0](LICENSE) |
+| `assets/paving/*.py` | 项目铺地套件的程序制图与验证代码 | [Apache-2.0](LICENSE) |
+| `catalog/r03.json`、`materials/*/index.json` | 项目编写的材质资料和分类。保留拟合起点、技术描述、独立试色及已定义的语义槽 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| `assets/paving/` 中的 PNG、JPG、JSON 及说明 | 项目按固定种子、周期函数和解析花纹制作的贴图、图版、布局及测量资料，见[套件说明](assets/paving/README.md) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| `examples/` 的 PNG、GLB 及指纹 | 由库内脚本从数字参数生成的试件、贴图、示意图及渲染图 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| 各级 Markdown 文档 | 项目原创说明 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+
+R03 公开目录从 SHA-256 为 `779c6289b205d27680be1234b4adbd53eb5cc39a477664a37f89d1c4aba64933` 的审阅版本导出。发布整理时，将 120 个独立配方包与核心记录比对，并逐一核对其 360 个试色记录。室外分类是本库按适用部件做的编辑选择。归档中的参考影像、参考图坐标、检测结果和离线引擎不参与本库分发。
+
+Apache 和 Creative Commons 许可文件为发布机构提供的原文，适用各自的文本说明。Python、Pillow、NumPy、SciPy 与 Blender 是用户自行安装的工具。[Apache 官方文本](https://www.apache.org/licenses/LICENSE-2.0.txt) · [CC BY 4.0 官方文本](https://creativecommons.org/licenses/by/4.0/legalcode.txt)

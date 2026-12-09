@@ -1,0 +1,14 @@
+{
+  "maps/M-009-height.png": "13531ceee2d592d85036c875c749cd1f2799c0879af355ca6218272db963dcc1",
+  "maps/M-009-normal.png": "39fbfae07eb254f0cad12acfffd2fee24bf4bb6404090eec9e992b61f5c6fa19",
+  "maps/M-009-roughness.png": "c2fb30d3fee5ce21e5abfd05a6085f296174046ee72487bed3c3d7aee00d84c0",
+  "maps/M-012-height.png": "306fe3177b4c8dc1a3d0fd31d0ccd0163c8f11b428bbec9412e6274e15c43d86",
+  "maps/M-012-normal.png": "c4921b91fa7cd42569f37131250f029c40648fb335921fd83c936baf65ea5a0e",
+  "maps/M-012-roughness.png": "bc3c7f3002ef73c3c0d796b47fe527a79efd7a6d0f0609748794f6a5a8b3e3f0",
+  "maps/M-024-height.png": "32020472ccd5f5a1c49be74cd28bb30aece887bfd9526242bf644cd6c0a7647b",
+  "maps/M-024-normal.png": "eb9b4e4a2d14b8341ee370f0f1e9b57b6cdf128338d2f7fe5e42d6613a087ee6",
+  "maps/M-024-roughness.png": "ebd87e7c6ac6030752699cf8b85ca4ff0bcb976c6d19b8d3eb6f1a08098bf2f5",
+  "outdoor-samples.glb": "d66ddd3bcd49b966d3b4090d8977d837d60e0ece31aff0dd048219ac190654ba",
+  "studio.png": "d2a355b07877927b83df0b795172138ab35677eb7ace5294f30b821638c790d5",
+  "swatches.png": "0dcd0d2da8f87a9499d2d7fb4a7a236a961d6bbe21425e0d67d885741e8887f3"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "pebble_light",
+  "name_zh": "水洗石·浅砂",
+  "resolution_px": [
+    512,
+    512
+  ],
+  "physical_repeat_mm": [
+    100,
+    100
+  ],
+  "texel_density_px_m": [
+    5120.0,
+    5120.0
+  ],
+  "uv": "按单枚网格表面连续取样",
+  "height_range_mm": [
+    -0.36,
+    0.36
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 0.72",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 163,
+  "maps_sha256": {
+    "basecolor.png": "17096f18c639f5cae0885b1746d546589f7c33188973f29bcf999be6b1cd1043",
+    "height.png": "d5e5fb5b2a815cdf99fdec8964d343c5e48817c4c49b638e8b11e7f7b6053839",
+    "normal.png": "16e805549dbeba4e1b53bbe880bf7ee63da2780b34eae6adfe6d7ca8971274bb",
+    "orm.png": "7a49d9a7e82291207b7e1fc8e53ec81b258b361a2045b9aca05417c016885b78"
+  }
+}

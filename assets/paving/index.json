@@ -1,0 +1,65 @@
+{
+  "revision": "2026-12-09-r1",
+  "materials": [
+    {
+      "id": "bed",
+      "name": "外露灰砂铺床",
+      "metadata": "bed/material.json"
+    },
+    {
+      "id": "flower_border",
+      "name": "水泥花砖·直边",
+      "metadata": "flower_border/material.json"
+    },
+    {
+      "id": "flower_corner",
+      "name": "水泥花砖·西北阳角",
+      "metadata": "flower_corner/material.json"
+    },
+    {
+      "id": "flower_field",
+      "name": "水泥花砖·四叶场心",
+      "metadata": "flower_field/material.json"
+    },
+    {
+      "id": "metal",
+      "name": "深色细拉丝折板",
+      "metadata": "metal/material.json"
+    },
+    {
+      "id": "pebble",
+      "name": "水洗石·苔灰",
+      "metadata": "pebble/material.json"
+    },
+    {
+      "id": "pebble_alt",
+      "name": "水洗石·暖褐",
+      "metadata": "pebble_alt/material.json"
+    },
+    {
+      "id": "pebble_light",
+      "name": "水洗石·浅砂",
+      "metadata": "pebble_light/material.json"
+    },
+    {
+      "id": "stone",
+      "name": "细粒火烧花岗岩",
+      "metadata": "stone/material.json"
+    },
+    {
+      "id": "stone_edge",
+      "name": "深灰凿纹花岗岩",
+      "metadata": "stone_edge/material.json"
+    },
+    {
+      "id": "wood",
+      "name": "纵切户外木板",
+      "metadata": "wood/material.json"
+    },
+    {
+      "id": "wood_end",
+      "name": "横切木端面",
+      "metadata": "wood_end/material.json"
+    }
+  ]
+}

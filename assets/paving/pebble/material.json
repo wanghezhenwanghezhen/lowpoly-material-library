@@ -1,0 +1,34 @@
+{
+  "id": "pebble",
+  "name_zh": "水洗石·苔灰",
+  "resolution_px": [
+    512,
+    512
+  ],
+  "physical_repeat_mm": [
+    100,
+    100
+  ],
+  "texel_density_px_m": [
+    5120.0,
+    5120.0
+  ],
+  "uv": "按单枚网格表面连续取样",
+  "height_range_mm": [
+    -0.36,
+    0.36
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 0.72",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 161,
+  "maps_sha256": {
+    "basecolor.png": "d8c7e65788b92fca57f1937861a7237e9f03d135ef40aba2a4d162a9b7711394",
+    "height.png": "bd030d5057615869a20998158ee78269af2fe52c52dbcd2152f5ebe2e53167f1",
+    "normal.png": "bf70f439e94b8cbde49b763f3050ea655f0e6be67c4bcfc1e3b3ea235f4bfc77",
+    "orm.png": "bd5ee9794788bf5d270bcf91f7d685fd4fa64d23760536d280bce43595c84ac2"
+  }
+}

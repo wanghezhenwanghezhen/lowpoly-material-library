@@ -1,0 +1,34 @@
+{
+  "id": "wood_end",
+  "name_zh": "横切木端面",
+  "resolution_px": [
+    512,
+    256
+  ],
+  "physical_repeat_mm": [
+    150,
+    75
+  ],
+  "texel_density_px_m": [
+    3413.33,
+    3413.33
+  ],
+  "uv": "U横过板宽，V跨过板厚；按实际端面取样",
+  "height_range_mm": [
+    -0.65,
+    0.65
+  ],
+  "height_decode_mm": "(uint16/65535 - 0.5) * 1.3",
+  "height_usage": "optional scalar in millimetres; if displaced near camera avoid adding full normal a second time",
+  "basecolor": "sRGB",
+  "normal": "linear tangent-space OpenGL +Y; PNG top=N",
+  "orm": "linear; R=micro AO G=roughness B=metalness",
+  "generation": "原创程序生成，固定随机种子，基色不烘焙定向光；无图片采样。",
+  "seed": 113,
+  "maps_sha256": {
+    "basecolor.png": "6202540268bae8cdea67ed71dd70e4f6ef9cab21a02f9740c5b6c4b44095e45a",
+    "height.png": "dae7b43c13cd6a6ed45b8f342d5c74854061ea17c446b1511ec3487a95c41f3f",
+    "normal.png": "8dfdca19c2d52013929bb42ad36e8c006da21021d540e23f91564e216ff714cb",
+    "orm.png": "b57e4e248794d8834fc638f534db2fcf61a649317cb0a2b669aa340d61c7646f"
+  }
+}
