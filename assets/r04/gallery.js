@@ -3,7 +3,7 @@ const modes=['无彩','试配一','试配二','试配三'];
 const scopes=[['all','全部'],['indoor','室内材质'],['objects','物件材质']];
 const slotNames={baseColor:'基色',secondaryColor:'副色',sheenColor:'绒光色',emissiveColor:'发光色'};
 const byId=new Map(r04Materials.map(r=>[r.id,r]));
-let scope='all',mode=0,active=null,detailMode=0,draw=null,live=false,pass='lit';
+let activePath=null,scope='all',mode=0,active=null,detailMode=0,draw=null,live=false,pass='lit';
 function buttons(parent,labels,selected,change){
  parent.replaceChildren(...labels.map((text,i)=>{const b=document.createElement('button');b.textContent=text;
   b.setAttribute('aria-pressed',String(i===selected));b.onclick=()=>change(i);return b}));
@@ -12,9 +12,9 @@ function swatch(color){const s=document.createElement('i');s.className='sw';s.st
 function sample(r,i){return i?r.palettes[i-1].semantic_slots:{baseColor:'#B8B8B8',secondaryColor:'#8C8C8C'}}
 function src(r,i){return r04Frame(r.id,i)}
 function updateList(){
- buttons(get('scopes'),scopes.map(s=>s[1]),scopes.findIndex(s=>s[0]===scope),i=>{scope=scopes[i][0];updateList()});
+ if(!activePath) buttons(get('tabs'),scopes.map(s=>s[1]),scopes.findIndex(s=>s[0]===scope),i=>{scope=scopes[i][0];updateList()});
  buttons(get('filters'),modes,mode,i=>{mode=i;updateList()});
- const query=get('q').value.trim().toLowerCase(),rows=r04Materials.filter(r=>(scope==='all'||r.scope===scope)&&[r.id,r.name,r.subject,r.mechanism].join(' ').toLowerCase().includes(query));
+ const query=get('q').value.trim().toLowerCase(),rows=r04Materials.filter(r=>(activePath?activePath.matches(r.id):(scope==='all'||r.scope===scope))&&[r.id,r.name,r.subject,r.mechanism].join(' ').toLowerCase().includes(query));
  get('count').textContent=rows.length+' 项';
  get('list').replaceChildren(...rows.map(r=>{const b=document.createElement('button');b.className='card';b.dataset.id=r.id;
   const img=document.createElement('img');img.src=src(r,mode);img.loading='lazy';img.alt='';
@@ -42,4 +42,8 @@ function route(){const query=new URLSearchParams(location.hash.slice(1)),r=byId.
  updateList();if(r)openRow(r,Math.min(3,Math.max(0,Number(query.get('p'))||0)))}
 get('q').oninput=updateList;get('close').onclick=()=>get('detail').close();
 get('live').onclick=()=>{live=!live;updateDetail()};get('unlit').onclick=()=>{pass=pass==='lit'?'unlit':'lit';updateDetail()};
+if(window.materialDirectory && window.mountMaterialDirectory){
+ const {entries,tree}=materialDirectory;
+ mountMaterialDirectory({entries,tree:{indoor:tree.indoor,objects:tree.objects},available:r04Materials.map(r=>r.id),onChange(state){activePath=state;updateList()}});
+}
 window.addEventListener('hashchange',route);route();
