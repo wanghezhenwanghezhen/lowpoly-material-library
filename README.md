@@ -8,6 +8,8 @@
 
 ## 从哪里开始
 
+池水可以用 Three.js WebGL2 运行可编辑的水面表现。在地图实际水面上先采集不透明池底的颜色、深度和水面轮廓，再按米制坐标计算折射、吸收和波纹。同一视角可切换原始、写实、Lowpoly 三种表现。[水面模块、参数和试池](assets/water/README.md)
+
 硬质铺地已扩展到 175 项。140 套新增 PBR 包括花砖、地砖、导向与提示盲道、沙砾、嵌铺鹅卵石和石板。每套提供米制周期与四张贴图。[看全部新增铺地缩略图](assets/hardscape/lookbook.md) · [材质规格与接线](assets/hardscape/README.md)
 
 铺地设计与渲染可以共用[铺地材质交接规范](contracts/paving/references/paving-material-review.md)。在仓库根目录运行 `python contracts/paving/scripts/paving_material_review.py verify-contract` 即可读回版本与文件指纹。需要复核目标实帧时，按规范分别提供邻地、人视与地图机位的输入，对照同一块石材的顶面、侧面和普通灰缝。
@@ -44,7 +46,7 @@ python tools/verify.py
 python assets/paving/verify.py
 ```
 
-第一条命令使用 Python 标准库检查 R03 编号、数值区间、试色槽、室外分类及示例文件指纹，逐字节比较 GLB 内的贴图与独立 PNG。第二条验证 12 套 PBR 套件。重建独立示例的方法见[试件说明](examples/README.md)。
+第一条命令使用 Python 标准库检查 R03 编号、数值区间、试色槽、室外分类及示例文件指纹，逐字节比较 GLB 内的贴图与独立 PNG，并核对水面源码、试池、已记录的控件测量和 18 帧预览。第二条验证 12 套 PBR 套件。重建独立示例的方法见[试件说明](examples/README.md)。
 
 ## 许可
 

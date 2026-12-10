@@ -102,7 +102,34 @@ def check_examples(rows):
         require(hashlib.sha256((directory/name).read_bytes()).hexdigest()==expected,name)
 
 
+def check_water():
+    directory = ROOT / "assets/water"
+    contract = read("assets/water/contract.json")
+    sample = read("assets/water/sample.json")
+    require(contract["modes"] == ["original", "realistic", "lowpoly"], "Water modes")
+    for key, name in (("module", "water.mjs"), ("contract", "contract.json"), ("fixture", "basin-demo.mjs")):
+        require(hashlib.sha256((directory / name).read_bytes()).hexdigest() == sample["sourceSHA256"][key], name)
+    comparisons = sample["mapWaterOnlyComparisons"]
+    for row in comparisons.values():
+        require(row["dryChangedBeyondOnePixel"] == row["zeroMaskChanged"] == 0, "Reported dry pixels changed")
+    require(comparisons["freeze-both"]["wetChanged"] == 0, "Frozen water changed")
+    require(comparisons["t1"]["wetChanged"] > 0, "Moving water showed no change")
+    for filename, expected_frames in (("comparison.webp", 0), ("motion.webp", 18)):
+        data = (directory / filename).read_bytes()
+        require(data[:4] == b"RIFF" and data[8:12] == b"WEBP", filename)
+        require(int.from_bytes(data[4:8], "little") + 8 == len(data), filename)
+        offset, animated_frames = 12, 0
+        while offset < len(data):
+            kind, size = struct.unpack_from("<4sI", data, offset)
+            if kind == b"ANMF":
+                animated_frames += 1
+            offset += 8 + size + size % 2
+        require(offset == len(data) and animated_frames == expected_frames, filename)
+
+
 if __name__ == "__main__":
     check_examples(check_catalog())
+    check_water()
     print("R03 verified: 120 recipes, 360 palettes, 91 outdoor IDs, 17 multi-slot recipes.")
     print("Examples verified: 9 data maps, 1 illustration, 1 studio render, 3 embedded glTF materials.")
+    print("Water sample verified: module, contract, procedural basin, recorded control comparisons and 18-frame preview.")

@@ -1,0 +1,19 @@
+{
+  "id": "lowpoly-water-expression/1.0.0",
+  "module": "water.mjs",
+  "export": "createWaterProvider",
+  "factory": "createWaterProvider(THREE, {renderer, scene, surface, up, axisU, metersPerUnit, captureScale, excludeFromCapture})",
+  "frame": "water.prepare(camera, {timeSeconds, mode, layers, diagnostic}); renderer.render(scene, camera);",
+  "modes": ["original", "realistic", "lowpoly"],
+  "layers": ["refraction", "absorption", "broadWave", "detailWave", "reflection", "caustics", "ripple"],
+  "diagnostics": ["lit", "mask", "bedColor", "thickness", "normal", "offset", "absorbance", "caustics"],
+  "time": "waveTimeSeconds and causticTimeSeconds default to timeSeconds. Hold them independently to freeze a layer.",
+  "ripple": {"defaultEnabled":false,"centerM":[0,0],"axis":"world dot axisU, axisV, in meters","amplitudeM":0.009,"wavelengthM":0.4,"speedMps":0.27,"radiusM":1.6},
+  "caustics": "Animated procedural 3x3 F2-F1 bed-space approximation. A submerged depth hit, visible pool footprint and edge guard are required. Lowpoly uses weaker intensity.",
+  "axes": "up and axisU are orthogonal world-space unit vectors. Optional defaults Y-up and X-east. V=up cross axisU.",
+  "coordinates": "metersPerUnit meters per Three.js world unit. Actual horizontal surface geometry fixes the wetted polygon and holes. The camera can be perspective or orthographic.",
+  "framebuffer": "WebGL2 conventional depth, full single-camera viewport. Separate offscreen underwater RGB and depth plus projected water footprint. Call prepare before each render. Source scene supplies opaque bed and walls.",
+  "lifecycle": "Changing to original restores the exact source material (including arrays). dispose() restores the source, then releases only owned render targets/materials.",
+  "scope": "Single visible horizontal water surface per provider. Above-water camera; screen-space refraction cannot retrieve hidden or offscreen bed. Frame/edge guards fall back to unshifted capture.",
+  "source": "Independent procedural implementation; generated trial basin and measurements."
+}

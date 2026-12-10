@@ -4,6 +4,8 @@
 
 | 文件范围 | 来源和权利范围 | 许可 |
 |---|---|---|
+| `assets/water/` 下的 JavaScript 模块、着色器和演示代码 | 项目独立编写的水面效果和程序试池，Three.js 由使用者提供 | [Apache-2.0](LICENSE) |
+| `assets/water/` 下的原创文档、JSON、图像或动画 | 本项目的水面接口、参数、测量结果及程序试池渲染；[水面试池说明](assets/water/README.md) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | `assets/hardscape/*.py` | 原创铺地图案、石粒分布、PBR 生成与检查程序 | [Apache-2.0](LICENSE) |
 | `assets/hardscape/` 的图像、JSON 与文档 | 原创程序生成的铺地纹样、四通道资料、试样和目录 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | `tools/*.py` | 为本库编写的检索、校验、程序制图、GLB 建模和渲染代码 | [Apache-2.0](LICENSE) |

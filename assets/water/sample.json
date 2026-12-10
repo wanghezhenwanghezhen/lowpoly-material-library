@@ -1,0 +1,104 @@
+{
+  "kind": "independent synthetic pool, meters",
+  "scope": "Three r185 Intel WebGL2 at 800x520, DPR1",
+  "geometry": "Sloped broken-stone bed, fixed original surface slot; polygonal island and dry coping.",
+  "fullEvidenceFrames": 92,
+  "sourceSHA256": {
+    "three": "cb96352ce613ef97e0609c4aeeadbf96f3ec2f286ba44cfcd169eb9123df26d8",
+    "module": "64f0e7634fba283dfe8a06cbfae031d75fd077f81b0eedd0724f01438bd54fb3",
+    "contract": "51c8eac094689cc7b0a31ca98c72291abc400086a71cd4ea246b523a2ba9f940",
+    "fixture": "f1a5c7005b4f5a5f4a49ac50d086e13fc47e5413c1797e81d1d0d7c425150072"
+  },
+  "wetPixelCount": 219580,
+  "mapWaterOnlyComparisons": {
+    "source-marker": {
+      "wetChanged": 5728,
+      "wetMAE": 0.6037,
+      "dryChangedBeyondOnePixel": 0,
+      "zeroMaskChanged": 0
+    },
+    "without-refraction": {
+      "wetChanged": 116068,
+      "wetMAE": 4.0899,
+      "dryChangedBeyondOnePixel": 0,
+      "zeroMaskChanged": 0
+    },
+    "without-caustics": {
+      "wetChanged": 33431,
+      "wetMAE": 0.3723,
+      "dryChangedBeyondOnePixel": 0,
+      "zeroMaskChanged": 0
+    },
+    "t1": {
+      "wetChanged": 218333,
+      "wetMAE": 21.4756,
+      "dryChangedBeyondOnePixel": 0,
+      "zeroMaskChanged": 0
+    },
+    "freeze-both": {
+      "wetChanged": 0,
+      "wetMAE": 0.0,
+      "dryChangedBeyondOnePixel": 0,
+      "zeroMaskChanged": 0
+    }
+  },
+  "performance": {
+    "original": {
+      "gpuMs": {
+        "n": 12,
+        "median": 0.6515,
+        "p95": 0.6568
+      },
+      "syncMs": {
+        "n": 18,
+        "median": 0.45,
+        "p95": 1.225
+      },
+      "rafMs": {
+        "n": 18,
+        "median": 16.7,
+        "p95": 26.775
+      },
+      "drawCalls": 133,
+      "triangles": 1142
+    },
+    "full": {
+      "gpuMs": {
+        "n": 12,
+        "median": 1.5938,
+        "p95": 1.6688
+      },
+      "syncMs": {
+        "n": 18,
+        "median": 1.7,
+        "p95": 2.13
+      },
+      "rafMs": {
+        "n": 18,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "drawCalls": 264,
+      "triangles": 2252
+    },
+    "half": {
+      "gpuMs": {
+        "n": 12,
+        "median": 1.3155,
+        "p95": 1.3507
+      },
+      "syncMs": {
+        "n": 18,
+        "median": 1.7,
+        "p95": 2.145
+      },
+      "rafMs": {
+        "n": 18,
+        "median": 16.7,
+        "p95": 16.8
+      },
+      "drawCalls": 264,
+      "triangles": 2252
+    }
+  }
+}
