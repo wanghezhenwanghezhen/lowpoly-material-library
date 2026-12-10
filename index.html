@@ -2,13 +2,29 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>材质库 · 分类目录</title>
 <link rel="stylesheet" href="assets/directory/navigation.css"><style>
 *{box-sizing:border-box}body{margin:0;background:#f6f5f1;color:#243a30;font:15px/1.6 system-ui,"Microsoft YaHei UI",sans-serif}main{max-width:1300px;margin:auto;padding:26px clamp(16px,4vw,60px) 60px}h1{font-size:clamp(34px,4vw,60px);line-height:1.12;margin:12px 0 18px}header,.filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #d6d9cf;margin-bottom:16px}a{color:#305f48}.filters{margin:16px 0 6px}input{background:white;border:1px solid #acb7aa;padding:9px;border-radius:5px;font:inherit;width:min(320px,100%)}#rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:0 22px}.entry{border-top:1px solid #d6d9cf;padding:12px 0;color:inherit;text-decoration:none}.entry:hover strong{text-decoration:underline}.entry small{display:block;color:#596e60}.entry strong{display:block}dialog{max-width:min(560px,94vw);color:inherit;background:#fffefa;border:1px solid #acb7aa;border-radius:6px}dialog button{float:right;font:inherit}dialog::backdrop{background:#243a3088}a:focus-visible,input:focus-visible{outline:3px solid #a26535;outline-offset:2px}
+#palettes{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0 14px}#palettes[hidden]{display:none}#palettes button{font:inherit;background:white;color:inherit;border:1px solid #bbc6bb;border-radius:4px;padding:5px 12px;cursor:pointer}#palettes [aria-pressed=true]{background:#243a30;color:white}.entry img{display:block;width:100%;aspect-ratio:7/4;object-fit:contain;background:#eeeee8;border-radius:4px;margin-bottom:5px}button:focus-visible{outline:3px solid #a26535;outline-offset:2px}
 </style></head><body><main><header><h1>材质库</h1><a href="assets/r04/index.html">R04 四档试片</a></header>
 <div class="directory-nav"><nav class="tabs" id="tabs" aria-label="材质大类"></nav><nav class="tabs" id="branches" aria-label="分类"></nav><nav class="tabs" id="leaves" aria-label="细分"></nav></div>
 <div class="filters"><input type="search" id="query" aria-label="搜索材质" placeholder="搜索名称、编号或类别"><output id="count" aria-live="polite"></output></div>
-<section id="rows" aria-label="材质目录"></section><dialog id="details"><button type="button" onclick="this.closest('dialog').close()">关闭</button><h2></h2><p></p><p></p><a href="catalog/r03.json">打开 R03 配方总表</a></dialog><p id="empty" hidden>没有匹配的材质。</p></main>
-<script src="catalog/directory.js"></script><script src="assets/directory/navigation.js"></script><script>
+<div id="palettes" role="group" aria-label="配方试片配色" hidden></div><section id="rows" aria-label="材质目录"></section><dialog id="details"><button type="button" onclick="this.closest('dialog').close()">关闭</button><h2></h2><p></p><p></p><a href="catalog/r03.json">打开 R03 配方总表</a></dialog><p id="empty" hidden>没有匹配的材质。</p></main>
+<script src="assets/directory/r03-frames.js"></script><script src="assets/r04/frames.js"></script><script src="catalog/directory.js"></script><script src="assets/directory/navigation.js"></script><script>
 const {entries,tree}=materialDirectory,query=document.getElementById('query');
-let selection;
+let selection, mode=0;
+const palettes=document.getElementById('palettes');
+function frame(id,i){return entries[id].kind==='R03 配方'?r03Frame(id,i):r04Frame(id,i)}
+function setMode(i){
+  mode=i;
+  Array.from(palettes.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  for(const img of document.querySelectorAll('.entry img')){
+    const card=img.closest('.entry');
+    img.src=frame(card.dataset.id,i);
+    if(entries[card.dataset.id].kind==='R04 配方')card.href=entries[card.dataset.id].source+'&p='+i;
+  }
+}
+['无彩','试配一','试配二','试配三'].forEach((label,i)=>{
+  const b=document.createElement('button');b.type='button';b.textContent=label;
+  b.setAttribute('aria-pressed',String(i===0));b.onclick=()=>setMode(i);palettes.append(b);
+});
 function render(){
   const needle=query.value.trim().toLowerCase(), list=[];
   for(const [id,r] of Object.entries(entries)){
@@ -25,8 +41,13 @@ function render(){
       params.textContent=r.recipe.material_class+'　'+Object.entries(r.recipe.parameters).map(([k,v])=>k+' '+v).join('　');
       dlg.showModal();
     };
+    if(r.kind==='R03 配方'||r.kind==='R04 配方'){
+      const img=document.createElement('img');img.loading='lazy';img.src=frame(id,mode);img.alt='';a.append(img);
+      if(r.kind==='R04 配方')a.href=r.source+'&p='+mode;
+    }
     a.append(meta,title);a.title=paths.join('；');list.push(a);
   }
+  palettes.hidden=!list.some(a=>a.querySelector('img'));
   document.getElementById('rows').replaceChildren(...list);document.getElementById('count').textContent=list.length+' 项';document.getElementById('empty').hidden=list.length>0;
 }
 mountMaterialDirectory({entries,tree,available:Object.keys(entries),onChange(s){selection=s;render()}});

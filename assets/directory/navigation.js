@@ -2,7 +2,11 @@
 window.mountMaterialDirectory = function ({entries, tree, available, onChange}) {
   const get = id => document.getElementById(id);
   const ids = new Set(available);
-  const rows = Object.entries(entries).filter(([id]) => ids.has(id));
+  // Fixed images are browsed in the prefab collection. A recipe owns its four preview states.
+  const rows = Object.entries(entries).filter(([id]) => ids.has(id)).map(([id,row]) => [
+    id, row.paths.filter(([scope]) => scope==='prefab' || row.kind==='R03 配方' || row.kind==='R04 配方')
+  ]);
+  const pathsById = new Map(rows);
   const scopes = {all:'全部', ...Object.fromEntries(Object.entries(tree).map(([id,[title]]) => [id,title]))};
   const aliases = {hardscape:'outdoor/hard'};
   let scope, branch, leaf;
@@ -12,16 +16,16 @@ window.mountMaterialDirectory = function ({entries, tree, available, onChange}) 
     scope = Object.hasOwn(scopes,s) ? s : 'all';
     branch = Object.hasOwn(tree[scope]?.[1] || {},b) ? b : '';
     try { leaf = branch && l ? decodeURIComponent(l) : ''; } catch { leaf = ''; }
-    if (leaf && !rows.some(([,r]) => matches(r))) leaf = '';
+    if (leaf && !rows.some(([,paths]) => matches(paths))) leaf = '';
   }
-  function matches(row) {
-    return scope==='all' || row.paths.some(([a,b,c]) => a===scope && (!branch || b===branch) && (!leaf || c===leaf));
+  function matches(paths) {
+    return scope==='all' || paths.some(([a,b,c]) => a===scope && (!branch || b===branch) && (!leaf || c===leaf));
   }
   function tally(level) {
     const counts = new Map();
-    for (const [,row] of rows) {
+    for (const [,paths] of rows) {
       const values = new Set();
-      for (const [a,b,c] of row.paths) {
+      for (const [a,b,c] of paths) {
         if (level===0) values.add(a);
         if (level===1 && a===scope) values.add(b);
         if (level===2 && a===scope && b===branch) values.add(c);
@@ -58,7 +62,7 @@ window.mountMaterialDirectory = function ({entries, tree, available, onChange}) 
       ...Object.entries(subs).filter(([k])=>groups.has(k)).map(([k,v])=>[k,v,groups.get(k)||0])] : [], branch,k=>route(scope,k));
     draw('leaves',branch ? [['','全部细分',groups.get(branch)||0],
       ...Array.from(leaves,([k,v])=>[k,k,v]).sort((a,b)=>a[0].localeCompare(b[0],'zh-CN'))] : [], leaf,k=>route(scope,branch,k));
-    onChange({scope,branch,leaf,matches:id=>!!entries[id] && matches(entries[id])});
+    onChange({scope,branch,leaf,matches:id=>pathsById.has(id) && matches(pathsById.get(id))});
   }
   window.addEventListener('hashchange',refresh);
   refresh();
