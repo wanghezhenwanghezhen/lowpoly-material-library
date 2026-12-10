@@ -1,0 +1,17 @@
+{
+  "schema": "grass-sward-rules/1",
+  "source": "Authored centimetre-scale turf, sharing the frozen folded-leaf templates. Site seed and macro points stay fixed.",
+  "windMarginM": 0.002,
+  "edgeSlackM": 0.0015,
+  "minimumLeafReachM": 0.009,
+  "macroCoreRadiusFraction": 0.30,
+  "macroCoreMinM": 0.012,
+  "macroCoreMaxM": 0.024,
+  "moduleSettings": {
+    "wet-bank": {"pitchM": 0.035, "leaves": [8,12], "heightM": [0.019,0.047], "widthM": [0.0048,0.0088], "reachM": [0.029,0.053], "prefabs": ["short-spreading","margin-ribbon"]},
+    "margin-transition": {"pitchM": 0.035, "leaves": [8,12], "heightM": [0.020,0.046], "widthM": [0.0045,0.0080], "reachM": [0.030,0.056], "prefabs": ["short-spreading","margin-ribbon","cut-blade"]},
+    "low-cut": {"pitchM": 0.035, "leaves": [9,13], "heightM": [0.016,0.036], "widthM": [0.0048,0.0085], "reachM": [0.032,0.055], "prefabs": ["short-spreading","cut-blade","short-spreading"]},
+    "dry-fine": {"pitchM": 0.047, "leaves": [6,10], "heightM": [0.017,0.042], "widthM": [0.0032,0.0062], "reachM": [0.026,0.052], "prefabs": ["fine-inroll","dry-lean","short-spreading"]},
+    "open-patch": {"preserveBareBands": true}
+  }
+}

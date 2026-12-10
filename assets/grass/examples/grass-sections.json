@@ -1,0 +1,341 @@
+{
+  "schema": "grass-section/1",
+  "units": "metres",
+  "up": "+Z",
+  "sections": [
+    {
+      "id": "sample-natural",
+      "source_edge": "bed-0/south",
+      "kind": "natural",
+      "edge_xy_m": [
+        [
+          0.0,
+          0
+        ],
+        [
+          0.14,
+          0
+        ]
+      ],
+      "source_top_z_m": [
+        0.011,
+        0.018
+      ],
+      "neighbor_id": "gravel",
+      "neighbor_top_z_m": [
+        -0.045,
+        -0.045
+      ],
+      "outward_xy": [
+        0,
+        -1
+      ],
+      "visible_in_normal_view": true,
+      "layers": [
+        {
+          "slot": "root_mat",
+          "depth_m": 0.021,
+          "triangles_xyz_m": [
+            [
+              [
+                0.0,
+                0,
+                0.011
+              ],
+              [
+                0.14,
+                0,
+                -0.003
+              ],
+              [
+                0.14,
+                0,
+                0.018
+              ]
+            ],
+            [
+              [
+                0.0,
+                0,
+                0.011
+              ],
+              [
+                0.0,
+                0,
+                -0.01
+              ],
+              [
+                0.14,
+                0,
+                -0.003
+              ]
+            ]
+          ]
+        },
+        {
+          "slot": "soil",
+          "depth_m": 0.09,
+          "triangles_xyz_m": [
+            [
+              [
+                0.0,
+                0,
+                -0.01
+              ],
+              [
+                0.14,
+                0,
+                -0.093
+              ],
+              [
+                0.14,
+                0,
+                -0.003
+              ]
+            ],
+            [
+              [
+                0.0,
+                0,
+                -0.01
+              ],
+              [
+                0.0,
+                0,
+                -0.1
+              ],
+              [
+                0.14,
+                0,
+                -0.093
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-buried",
+      "source_edge": "bed-1/south",
+      "kind": "buried",
+      "edge_xy_m": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.34,
+          0
+        ]
+      ],
+      "source_top_z_m": [
+        0.011,
+        0.018
+      ],
+      "neighbor_id": "flush-frame",
+      "neighbor_top_z_m": [
+        0.035,
+        0.035
+      ],
+      "outward_xy": [
+        0,
+        -1
+      ],
+      "visible_in_normal_view": false,
+      "layers": [
+        {
+          "slot": "root_mat",
+          "depth_m": 0.024,
+          "triangles_xyz_m": [
+            [
+              [
+                0.2,
+                0,
+                0.011
+              ],
+              [
+                0.34,
+                0,
+                -0.006
+              ],
+              [
+                0.34,
+                0,
+                0.018
+              ]
+            ],
+            [
+              [
+                0.2,
+                0,
+                0.011
+              ],
+              [
+                0.2,
+                0,
+                -0.013
+              ],
+              [
+                0.34,
+                0,
+                -0.006
+              ]
+            ]
+          ]
+        },
+        {
+          "slot": "soil",
+          "depth_m": 0.105,
+          "triangles_xyz_m": [
+            [
+              [
+                0.2,
+                0,
+                -0.013
+              ],
+              [
+                0.34,
+                0,
+                -0.111
+              ],
+              [
+                0.34,
+                0,
+                -0.006
+              ]
+            ],
+            [
+              [
+                0.2,
+                0,
+                -0.013
+              ],
+              [
+                0.2,
+                0,
+                -0.118
+              ],
+              [
+                0.34,
+                0,
+                -0.111
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-diagnostic",
+      "source_edge": "bed-2/south",
+      "kind": "diagnostic",
+      "edge_xy_m": [
+        [
+          0.4,
+          0
+        ],
+        [
+          0.54,
+          0
+        ]
+      ],
+      "source_top_z_m": [
+        0.011,
+        0.018
+      ],
+      "neighbor_id": "flush-frame",
+      "neighbor_top_z_m": [
+        0.035,
+        0.035
+      ],
+      "outward_xy": [
+        0,
+        -1
+      ],
+      "visible_in_normal_view": false,
+      "layers": [
+        {
+          "slot": "root_mat",
+          "depth_m": 0.024,
+          "triangles_xyz_m": [
+            [
+              [
+                0.4,
+                0,
+                0.011
+              ],
+              [
+                0.54,
+                0,
+                -0.006
+              ],
+              [
+                0.54,
+                0,
+                0.018
+              ]
+            ],
+            [
+              [
+                0.4,
+                0,
+                0.011
+              ],
+              [
+                0.4,
+                0,
+                -0.013
+              ],
+              [
+                0.54,
+                0,
+                -0.006
+              ]
+            ]
+          ]
+        },
+        {
+          "slot": "soil",
+          "depth_m": 0.105,
+          "triangles_xyz_m": [
+            [
+              [
+                0.4,
+                0,
+                -0.013
+              ],
+              [
+                0.54,
+                0,
+                -0.111
+              ],
+              [
+                0.54,
+                0,
+                -0.006
+              ]
+            ],
+            [
+              [
+                0.4,
+                0,
+                -0.013
+              ],
+              [
+                0.4,
+                0,
+                -0.118
+              ],
+              [
+                0.54,
+                0,
+                -0.111
+              ]
+            ]
+          ]
+        }
+      ],
+      "diagnostic_window": "isolated-cut"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>草丛与连续草皮</title>
+<style>body{font:16px system-ui,sans-serif;margin:2rem auto;padding:0 1rem;max-width:780px;background:#faf8f1;color:#233b32}fieldset{display:flex;gap:1.2rem;border:0;padding:0 0 1rem}canvas{display:block;width:100%;height:auto}output{display:block;margin:.8rem 0}h1{font-size:1.5rem}</style>
+<h1>草丛与连续草皮</h1>
+<fieldset disabled><label><input id="macro" type="checkbox" checked>功能草丛</label><label><input id="sward" type="checkbox" checked>厘米级草皮叶</label></fieldset>
+<canvas width="675" height="480"></canvas><output aria-live="polite">正在载入合成地块与草叶网格…</output>
+<script type="module">
+import { createGrassLayers } from "./three-grass.mjs";
+const status = document.querySelector("output");
+try {
+  const params = new URLSearchParams(location.search);
+  const pkg = await import(params.get("three") || "https://cdn.jsdelivr.net/npm/three@0.185.0/build/three.module.js");
+  const THREE = pkg.default || pkg;
+  async function load(folder, stem) {
+    const folderURL = new URL(folder, location.href);
+    const response = await fetch(new URL(stem+".json", folderURL));
+    if (!response.ok) throw Error("找不到生成文件 " + response.url);
+    const manifest = await response.json();
+    const raw = await fetch(new URL(manifest.binary.file, folderURL));
+    if (!raw.ok) throw Error("找不到网格文件 " + raw.url);
+    return { manifest, buffer: await raw.arrayBuffer() };
+  }
+  const layers = await createGrassLayers(THREE, {
+    macro: await load("./demo-mesh/", "grass-modules"),
+    sward: await load("./demo-mesh/", "grass-sward")
+  });
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(0xeae6d9);
+  scene.add(layers.group, new THREE.HemisphereLight(0xfff9dc,0xb6baa1,1.9));
+  const sun = new THREE.DirectionalLight(0xfff4cf,2.2); sun.position.set(-3,-2,6); scene.add(sun);
+  const camera = new THREE.OrthographicCamera(-.81,.81,.576,-.576,.01,20);
+  camera.up.set(0,0,1); camera.position.set(2.37,-1.5,1.53); camera.lookAt(1.87,.74,.045);
+  const renderer = new THREE.WebGLRenderer({canvas:document.querySelector("canvas"), antialias:true});
+  renderer.setSize(675,480,false);
+  function draw() {
+    for(const key of ["macro","sward"]) layers.setLayerVisible(key, document.getElementById(key).checked);
+    renderer.render(scene,camera);
+    status.textContent = "当前视图 " + renderer.info.render.triangles.toLocaleString("zh-CN") + " 个三角形";
+  }
+  document.querySelector("fieldset").disabled = false;
+  document.querySelector("fieldset").addEventListener("change",draw);
+  draw();
+  addEventListener("pagehide",()=>{ layers.dispose();renderer.dispose(); },{once:true});
+} catch(error) {
+  status.textContent = "载入失败。请先按 README 生成 demo-mesh，再通过本地 HTTP 打开本页。" + error.message;
+}
+</script></html>

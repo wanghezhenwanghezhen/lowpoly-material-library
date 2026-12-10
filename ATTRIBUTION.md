@@ -4,6 +4,9 @@
 
 | 文件范围 | 来源和权利范围 | 许可 |
 |---|---|---|
+| `assets/grass/scripts/*.py`、`assets/grass/three-grass.mjs`、`assets/grass/demo.html` | 项目原创的草域及叶网格生成、双层显示、三角投影和草底剖面检查代码。Three.js 由运行端提供 | [Apache-2.0](LICENSE) |
+| `assets/grass/` 的原创 JSON、PPM、PNG、WebP 与文档 | 原创叶型模板、功能规则、合成小地块与色样、剖面练习、实际网格图版。外部材质清单登记链接和 SHA | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| 草底清单指向的两套 Poly Haven 扫描材质 | Charlotte Baglioni 的 Leafy Grass 与 Withered Grass，均为 2 米幅宽；原始贴图由 Poly Haven 分发 | [原作者素材许可 CC0](https://polyhaven.com/license) · [两套原始来源](assets/grass/texture-sources.json) |
 | `assets/water/` 下的 JavaScript 模块、着色器和演示代码 | 项目独立编写的水面效果和程序试池，Three.js 由使用者提供 | [Apache-2.0](LICENSE) |
 | `assets/water/` 下的原创文档、JSON、图像或动画 | 本项目的水面接口、参数、测量结果及程序试池渲染；[水面试池说明](assets/water/README.md) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | `assets/hardscape/*.py` | 原创铺地图案、石粒分布、PBR 生成与检查程序 | [Apache-2.0](LICENSE) |

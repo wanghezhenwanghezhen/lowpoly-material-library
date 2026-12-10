@@ -127,9 +127,24 @@ def check_water():
         require(offset == len(data) and animated_frames == expected_frames, filename)
 
 
+def check_grass():
+    directory = ROOT / "assets/grass"
+    release = read("assets/grass/release.json")
+    for name, expected in release["files_sha256"].items():
+        path = (directory / name).resolve()
+        require(path.is_relative_to(directory.resolve()), "Grass inventory path")
+        require(hashlib.sha256(path.read_bytes()).hexdigest() == expected, name)
+    rules = read("assets/grass/assets/grass-modules-r2/module-rules.json")
+    shapes = read("assets/grass/assets/grass-modules-r2/leaf-prefabs.json")["models"]
+    used = {p for module in rules["modules"].values() for p in module["prefabs"]}
+    require(len(rules["modules"]) == 5 and len(shapes) == 7 and used == set(shapes), "Grass module and prefab references")
+
+
 if __name__ == "__main__":
     check_examples(check_catalog())
     check_water()
+    check_grass()
     print("R03 verified: 120 recipes, 360 palettes, 91 outdoor IDs, 17 multi-slot recipes.")
     print("Examples verified: 9 data maps, 1 illustration, 1 studio render, 3 embedded glTF materials.")
     print("Water sample verified: module, contract, procedural basin, recorded control comparisons and 18-frame preview.")
+    print("Grass assets verified: 5 grass modules, 7 leaf shapes and synthetic fixture sources.")

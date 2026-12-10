@@ -1,0 +1,20 @@
+{
+  "schema": "grass-module-rules/2",
+  "source": "Authored design candidates for wet-margin and dry lawn. Dimensions are metre design values. Colour anchors are read from the actual site's ledger.",
+  "windMarginM": 0.006,
+  "shoreBandM": 0.23,
+  "transitionBandM": 0.49,
+  "minimumBoundarySlackM": 0.003,
+  "minimumCrownClearanceM": 0.007,
+  "domains": {
+    "wet-margin": {"rootMatDepthM": 0.026, "rootedTopsoilDepthM": 0.120, "default": "low-cut", "transition": "margin-transition", "edge": "wet-bank"},
+    "dry": {"rootMatDepthM": 0.018, "rootedTopsoilDepthM": 0.095, "default": "dry-fine", "patch": "open-patch"}
+  },
+  "modules": {
+    "wet-bank": {"label": "湿岸挺叶丛", "layer": "tall-bank", "microClusters": [4,6], "leavesPerMicro": [7,10], "heightM": [0.155,0.265], "widthM": [0.009,0.016], "reachM": [0.019,0.048], "desiredRadiusM": 0.104, "prefabs": ["arched-sedge","erect-keel","arched-sedge"], "rootSaturation": 0.03, "rootValue": -0.115, "tipValue": 0.035},
+    "low-cut": {"label": "低剪密铺草底", "layer": "low-mat", "microClusters": [5,7], "leavesPerMicro": [7,10], "heightM": [0.040,0.080], "widthM": [0.005,0.010], "reachM": [0.018,0.052], "desiredRadiusM": 0.115, "prefabs": ["cut-blade","short-spreading"], "rootSaturation": 0.03, "rootValue": -0.085, "tipValue": 0.035},
+    "margin-transition": {"label": "岸后高低过渡", "layer": "mixed-fringe", "microClusters": [4,5], "leavesPerMicro": [6,9], "heightM": [0.072,0.157], "widthM": [0.006,0.013], "reachM": [0.021,0.058], "desiredRadiusM": 0.110, "prefabs": ["margin-ribbon","short-spreading","erect-keel"], "rootSaturation": 0.025, "rootValue": -0.105, "tipValue": 0.040},
+    "dry-fine": {"label": "干草细叶扇簇", "layer": "fine-dry", "microClusters": [3,4], "leavesPerMicro": [5,8], "heightM": [0.082,0.167], "widthM": [0.0032,0.0062], "reachM": [0.028,0.066], "desiredRadiusM": 0.102, "prefabs": ["fine-inroll","dry-lean"], "rootSaturation": 0.02, "rootValue": -0.10, "tipValue": 0.075},
+    "open-patch": {"label": "疏斑矮草与留空", "layer": "sparse-dry", "microClusters": [1,2], "leavesPerMicro": [3,6], "heightM": [0.046,0.107], "widthM": [0.003,0.006], "reachM": [0.020,0.043], "desiredRadiusM": 0.065, "prefabs": ["dry-lean","fine-inroll","cut-blade"], "rootSaturation": 0.015, "rootValue": -0.065, "tipValue": 0.080}
+  }
+}

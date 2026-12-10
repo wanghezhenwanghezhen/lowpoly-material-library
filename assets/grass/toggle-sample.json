@@ -1,0 +1,60 @@
+{
+  "changed": {
+    "empty-macro": 24936,
+    "empty-sward": 64581,
+    "macro-both": 57067,
+    "sward-both": 24454,
+    "both-restore": 0,
+    "hidden-module": 31132,
+    "module-restore": 0
+  },
+  "info": {
+    "empty": {
+      "tris": 0,
+      "draws": 0,
+      "sha256": "2d1dfc1406ed383c24d45af86b7f8a22eaccdb132bb237a7c1391115f37e599c"
+    },
+    "macro": {
+      "tris": 63512,
+      "draws": 5,
+      "sha256": "38b1a4ce7880dbc8528361a5a9d4178be60e522a00cbdab178c065d186725899"
+    },
+    "sward": {
+      "tris": 531672,
+      "draws": 4,
+      "sha256": "695f008e3134f106e4e29e7093ae404a55ed4a7aae96db59f9cb08b7104a256f"
+    },
+    "both": {
+      "tris": 595184,
+      "draws": 9,
+      "sha256": "a3ef89ae0369a13a1e6a372156dca75aeb5fa5e3e6dd4d3016773421d5964a8e"
+    },
+    "restore": {
+      "tris": 595184,
+      "draws": 9,
+      "sha256": "a3ef89ae0369a13a1e6a372156dca75aeb5fa5e3e6dd4d3016773421d5964a8e"
+    }
+  },
+  "device": "ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "three": "185",
+  "glError": 0,
+  "size": [
+    450,
+    320
+  ],
+  "inputs": [
+    "2006277f1b54c6eb188f7f06d38d1c653eace3196b4dc94b5331ae40da54b759",
+    "e4cce9716c31d04cfefb8889fb40bce2483e46c594276e27e6ed084ed54040f9"
+  ],
+  "hiddenModule": "low-cut",
+  "ui": [
+    "当前视图 595,184 个三角形",
+    "当前视图 63,512 个三角形",
+    "当前视图 531,672 个三角形",
+    "当前视图 0 个三角形",
+    "当前视图 595,184 个三角形"
+  ],
+  "browser": "158.0.8127.108",
+  "errors": [],
+  "accepted": true
+}

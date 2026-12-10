@@ -1,0 +1,34 @@
+{
+  "id": "functional-grass-modules/2",
+  "units": "metres, +Z",
+  "files_sha256": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "assets/grass-modules-r2/leaf-prefabs.json": "aedf4c7ae59cb15554ba6062e993d8ccdbdbefab7f417193a82f3c98399fd778",
+    "assets/grass-modules-r2/module-rules.json": "0f5279652522515a218b6838b40f2b8c3bd5970cf8d15f8678009b47edcba602",
+    "assets/grass-modules-r2/sward-rules.json": "5d05bf12f28469b9d08f3410659fa34a9221dcda7676a0fc0de4a9273f25a63d",
+    "demo.html": "d3ef60492fadd123c67e554ca63aee52bd8663079e73e04c9f113d82018c7d59",
+    "examples/grass-domain-swatches.ppm": "0b7311b3c631f0d8c5f10b91f2f48da789a26111ec5bed2d6f6e122b78dd7f78",
+    "examples/grass-modules-input.json": "3dae5523c87f125afc70024668483a4d32e99e134cadc1e46cb9dcf59422ac83",
+    "examples/grass-sections.json": "31e5b7b2dd3fde278e0fc5f1f7e0520d2fc524ee3a7bcae698ba112517b07117",
+    "layers.webp": "e84da408e24ed058a59030aca7929cfd4c717369accab3b331baea610e73b59d",
+    "modules.png": "648f7d30f9f40ae6e182772585fa6c7ad9a34dd2372f5e5771c19ded605ecc56",
+    "README.md": "4926a61ed44b5c62a8b082b6ab03258d016e37000c54e0f44f442219e7fe8c4b",
+    "scripts/check_grass_section.py": "9358599dcfef9aa6d32fac7b776fd35ec6dcff6034abdbf306a2601669cbddb1",
+    "scripts/grass_domains.py": "79f63d6b5c868c02b9e7d1e890708f2e78a575a8c7bf0e1d9e46daa3b61582ad",
+    "scripts/grass_modules.py": "924439f4e179d218233ddbf16852a5eb043bb4655a064a9b71bc477ebdbb31da",
+    "scripts/grass_sward.py": "15e10b5c66ff337bb59933bdb18341ac0867a1c10cb6b5d7c080025da92c530a",
+    "scripts/preview_modules.py": "bfc0de1d322a1b9a6bb6256424d66e45e153ddfee1692b9f0b39e7d2cdc06a93",
+    "texture-sources.json": "c25e6d54986728812629dd7f3f6283ddc9bd29d647c9bdb5a986288d80b5c2da",
+    "three-grass.mjs": "e58857e32d56f5de5fd3027758b0e9f30ce409388d9582df0644799a4cf70557",
+    "toggle-sample.json": "41cadc0fb2159ea7fdb802a578e8ba3b011405a97fe7139d299f4c06f8a729f4"
+  },
+  "fixture": {
+    "domains": 2,
+    "macro_anchors": 131,
+    "leaves": 4238,
+    "triangles": 63512,
+    "binary_sha256": "2006277f1b54c6eb188f7f06d38d1c653eace3196b4dc94b5331ae40da54b759",
+    "sward_binary_sha256": "e4cce9716c31d04cfefb8889fb40bce2483e46c594276e27e6ed084ed54040f9",
+    "sward_triangles": 531672
+  }
+}

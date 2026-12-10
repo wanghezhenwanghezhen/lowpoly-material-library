@@ -1,0 +1,84 @@
+{
+  "sourceLicense": "https://polyhaven.com/license",
+  "channels": [
+    {
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "author": "Charlotte Baglioni",
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+      "sha256": "8e1c6d21365d4b89bc5a35ab664da98a78dbc3ab9ba6100474881c8619a5b113",
+      "widthM": 2,
+      "size": [
+        2048,
+        2048
+      ],
+      "channel": "color"
+    },
+    {
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "author": "Charlotte Baglioni",
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_gl_2k.jpg",
+      "sha256": "df0cf0ce96e653f033e5b934d5b12995464bda027aa53bd12e329be889aa9f45",
+      "widthM": 2,
+      "size": [
+        2048,
+        2048
+      ],
+      "channel": "normal"
+    },
+    {
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "author": "Charlotte Baglioni",
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_arm_2k.jpg",
+      "sha256": "70d61c669fe9d186a84f5bb50e8a337083014d7e46534306a89d47d48fd5eb0e",
+      "widthM": 2,
+      "size": [
+        2048,
+        2048
+      ],
+      "channel": "arm"
+    },
+    {
+      "source": "https://polyhaven.com/a/withered_grass",
+      "author": "Charlotte Baglioni",
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_diff_2k.jpg",
+      "sha256": "0cf0fca68cbf4277199a2b9b7b3a8013357e4087247b1367f86d4a53b4fafa7e",
+      "widthM": 2,
+      "size": [
+        2048,
+        2048
+      ],
+      "channel": "color"
+    },
+    {
+      "source": "https://polyhaven.com/a/withered_grass",
+      "author": "Charlotte Baglioni",
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_nor_gl_2k.jpg",
+      "sha256": "5fd42baf06224086cb9afcb2f7a3b9f26feddd719bf1f9aed65ec49c586e7ff9",
+      "widthM": 2,
+      "size": [
+        2048,
+        2048
+      ],
+      "channel": "normal"
+    },
+    {
+      "source": "https://polyhaven.com/a/withered_grass",
+      "author": "Charlotte Baglioni",
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_arm_2k.jpg",
+      "sha256": "0b4bfb6549a56c48f7239be7f520124b38e7842188b8d1d53b0a376686c40371",
+      "widthM": 2,
+      "size": [
+        2048,
+        2048
+      ],
+      "channel": "arm"
+    }
+  ],
+  "use": "Optional reference scans only. The procedural fixture runs with its own synthetic swatch."
+}
