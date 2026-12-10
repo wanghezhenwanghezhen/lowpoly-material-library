@@ -1,5 +1,308 @@
 {
   "scope": "indoor",
-  "status": "reserved",
-  "groups": []
+  "revision": "R04",
+  "status": "design_candidate",
+  "catalog": "../../catalog/r04.json",
+  "groups": [
+    {
+      "id": "paint.wall",
+      "name": "乳胶/灰泥涂层",
+      "materials": [
+        "IN-001",
+        "IN-002",
+        "IN-003",
+        "IN-004"
+      ]
+    },
+    {
+      "id": "plaster.relief",
+      "name": "手塑墙面",
+      "materials": [
+        "IN-005",
+        "IN-006",
+        "IN-007",
+        "IN-008"
+      ]
+    },
+    {
+      "id": "plaster.smooth",
+      "name": "平滑灰泥",
+      "materials": [
+        "IN-009",
+        "IN-010",
+        "IN-011",
+        "IN-012"
+      ]
+    },
+    {
+      "id": "drywall.tile",
+      "name": "模块化吊顶",
+      "materials": [
+        "IN-013",
+        "IN-014",
+        "IN-015",
+        "IN-016"
+      ]
+    },
+    {
+      "id": "stone.tile",
+      "name": "地砖及石板",
+      "materials": [
+        "IN-017",
+        "IN-018",
+        "IN-019",
+        "IN-020"
+      ]
+    },
+    {
+      "id": "stone.masonry",
+      "name": "块石墙及填缝",
+      "materials": [
+        "IN-021",
+        "IN-022",
+        "IN-023",
+        "IN-024"
+      ]
+    },
+    {
+      "id": "ceramic.walltile",
+      "name": "釉面墙砖",
+      "materials": [
+        "IN-025",
+        "IN-026",
+        "IN-027",
+        "IN-028"
+      ]
+    },
+    {
+      "id": "wood.plank",
+      "name": "室内木地板",
+      "materials": [
+        "IN-029",
+        "IN-030",
+        "IN-031",
+        "IN-032"
+      ]
+    },
+    {
+      "id": "wood.parquet",
+      "name": "拼花木地板",
+      "materials": [
+        "IN-033",
+        "IN-034",
+        "IN-035",
+        "IN-036"
+      ]
+    },
+    {
+      "id": "wood.panel",
+      "name": "墙面和门板条拼木",
+      "materials": [
+        "IN-037",
+        "IN-038",
+        "IN-039",
+        "IN-040"
+      ]
+    },
+    {
+      "id": "wood.trim",
+      "name": "木收口、窗套与门套",
+      "materials": [
+        "IN-041",
+        "IN-042",
+        "IN-043",
+        "IN-044"
+      ]
+    },
+    {
+      "id": "wood.louver",
+      "name": "百叶门及格栅",
+      "materials": [
+        "IN-045",
+        "IN-046",
+        "IN-047",
+        "IN-048"
+      ]
+    },
+    {
+      "id": "wood.veneer",
+      "name": "木贴面和层板",
+      "materials": [
+        "IN-049",
+        "IN-050",
+        "IN-051",
+        "IN-052"
+      ]
+    },
+    {
+      "id": "wood.furniture",
+      "name": "家具实木",
+      "materials": [
+        "IN-053",
+        "IN-054",
+        "IN-055",
+        "IN-056"
+      ]
+    },
+    {
+      "id": "paint.panel",
+      "name": "着色板件和家具漆",
+      "materials": [
+        "IN-057",
+        "IN-058",
+        "IN-059",
+        "IN-060"
+      ]
+    },
+    {
+      "id": "laminate.panel",
+      "name": "层压板及柜台",
+      "materials": [
+        "IN-061",
+        "IN-062",
+        "IN-063",
+        "IN-064"
+      ]
+    },
+    {
+      "id": "textile.tatami",
+      "name": "榻榻米及草编",
+      "materials": [
+        "IN-065",
+        "IN-066",
+        "IN-067",
+        "IN-068"
+      ]
+    },
+    {
+      "id": "linen.cover",
+      "name": "床铺织物",
+      "materials": [
+        "IN-069",
+        "IN-070",
+        "IN-071",
+        "IN-072"
+      ]
+    },
+    {
+      "id": "textile.quilt",
+      "name": "拼布和厚褥",
+      "materials": [
+        "IN-073",
+        "IN-074",
+        "IN-075",
+        "IN-076"
+      ]
+    },
+    {
+      "id": "textile.drape",
+      "name": "窗帘桌布挂布",
+      "materials": [
+        "IN-077",
+        "IN-078",
+        "IN-079",
+        "IN-080"
+      ]
+    },
+    {
+      "id": "textile.upholstery",
+      "name": "织物软包",
+      "materials": [
+        "IN-081",
+        "IN-082",
+        "IN-083",
+        "IN-084"
+      ]
+    },
+    {
+      "id": "textile.rug",
+      "name": "地毯软面",
+      "materials": [
+        "IN-085",
+        "IN-086",
+        "IN-087",
+        "IN-088"
+      ]
+    },
+    {
+      "id": "paper.translucent",
+      "name": "纸木隔断纸面",
+      "materials": [
+        "IN-089",
+        "IN-090",
+        "IN-091",
+        "IN-092"
+      ]
+    },
+    {
+      "id": "paper.coated",
+      "name": "印刷纸饰面",
+      "materials": [
+        "IN-093",
+        "IN-094",
+        "IN-095",
+        "IN-096"
+      ]
+    },
+    {
+      "id": "paper.carton",
+      "name": "牛皮纸箱",
+      "materials": [
+        "IN-097",
+        "IN-098",
+        "IN-099",
+        "IN-100"
+      ]
+    },
+    {
+      "id": "metal.frame",
+      "name": "层架和扶手金属",
+      "materials": [
+        "IN-101",
+        "IN-102",
+        "IN-103",
+        "IN-104"
+      ]
+    },
+    {
+      "id": "metal.panel",
+      "name": "厨电面板和墙内五金",
+      "materials": [
+        "IN-105",
+        "IN-106",
+        "IN-107",
+        "IN-108"
+      ]
+    },
+    {
+      "id": "metal.satin",
+      "name": "拉丝类金属",
+      "materials": [
+        "IN-109",
+        "IN-110",
+        "IN-111",
+        "IN-112"
+      ]
+    },
+    {
+      "id": "light.diffuser",
+      "name": "室内灯罩扩散面",
+      "materials": [
+        "IN-113",
+        "IN-114",
+        "IN-115",
+        "IN-116"
+      ]
+    },
+    {
+      "id": "light.strip",
+      "name": "发光条与显示网格",
+      "materials": [
+        "IN-117",
+        "IN-118",
+        "IN-119",
+        "IN-120"
+      ]
+    }
+  ]
 }

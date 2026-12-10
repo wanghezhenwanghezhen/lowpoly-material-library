@@ -1,5 +1,308 @@
 {
   "scope": "objects",
-  "status": "reserved",
-  "groups": []
+  "revision": "R04",
+  "status": "design_candidate",
+  "catalog": "../../catalog/r04.json",
+  "groups": [
+    {
+      "id": "plastic.shell",
+      "name": "成型介电壳",
+      "materials": [
+        "PR-001",
+        "PR-002",
+        "PR-003",
+        "PR-004"
+      ]
+    },
+    {
+      "id": "plastic.cap",
+      "name": "塑料瓶盖",
+      "materials": [
+        "PR-005",
+        "PR-006",
+        "PR-007",
+        "PR-008"
+      ]
+    },
+    {
+      "id": "plastic.buttons",
+      "name": "键帽及弹性控制键",
+      "materials": [
+        "PR-009",
+        "PR-010",
+        "PR-011",
+        "PR-012"
+      ]
+    },
+    {
+      "id": "plastic.mesh",
+      "name": "开孔注塑篮板",
+      "materials": [
+        "PR-013",
+        "PR-014",
+        "PR-015",
+        "PR-016"
+      ]
+    },
+    {
+      "id": "plastic.tray",
+      "name": "注塑托盘与薄盒",
+      "materials": [
+        "PR-017",
+        "PR-018",
+        "PR-019",
+        "PR-020"
+      ]
+    },
+    {
+      "id": "plastic.wrap",
+      "name": "包装透明膜",
+      "materials": [
+        "PR-021",
+        "PR-022",
+        "PR-023",
+        "PR-024"
+      ]
+    },
+    {
+      "id": "metal.can",
+      "name": "饮罐及罐盖",
+      "materials": [
+        "PR-025",
+        "PR-026",
+        "PR-027",
+        "PR-028"
+      ]
+    },
+    {
+      "id": "metal.bare",
+      "name": "裸露金属及管件",
+      "materials": [
+        "PR-029",
+        "PR-030",
+        "PR-031",
+        "PR-032"
+      ]
+    },
+    {
+      "id": "metal.paint",
+      "name": "喷涂钢壳",
+      "materials": [
+        "PR-033",
+        "PR-034",
+        "PR-035",
+        "PR-036"
+      ]
+    },
+    {
+      "id": "metal.hardware",
+      "name": "拉手和柜门五金",
+      "materials": [
+        "PR-037",
+        "PR-038",
+        "PR-039",
+        "PR-040"
+      ]
+    },
+    {
+      "id": "metal.frame",
+      "name": "展架及物件钢框",
+      "materials": [
+        "PR-041",
+        "PR-042",
+        "PR-043",
+        "PR-044"
+      ]
+    },
+    {
+      "id": "metal.perforated",
+      "name": "穿孔/冲网金属板",
+      "materials": [
+        "PR-045",
+        "PR-046",
+        "PR-047",
+        "PR-048"
+      ]
+    },
+    {
+      "id": "paint.vehicle",
+      "name": "车辆漆外皮",
+      "materials": [
+        "PR-049",
+        "PR-050",
+        "PR-051",
+        "PR-052"
+      ]
+    },
+    {
+      "id": "glass.vehicle",
+      "name": "挡风玻璃及车窗",
+      "materials": [
+        "PR-053",
+        "PR-054",
+        "PR-055",
+        "PR-056"
+      ]
+    },
+    {
+      "id": "glass.bottle",
+      "name": "玻璃瓶体",
+      "materials": [
+        "PR-057",
+        "PR-058",
+        "PR-059",
+        "PR-060"
+      ]
+    },
+    {
+      "id": "glass.display",
+      "name": "显示器面及面罩",
+      "materials": [
+        "PR-061",
+        "PR-062",
+        "PR-063",
+        "PR-064"
+      ]
+    },
+    {
+      "id": "paint.panel",
+      "name": "道具色漆层",
+      "materials": [
+        "PR-065",
+        "PR-066",
+        "PR-067",
+        "PR-068"
+      ]
+    },
+    {
+      "id": "paint.chalk",
+      "name": "菜单黑板与哑墨",
+      "materials": [
+        "PR-069",
+        "PR-070",
+        "PR-071",
+        "PR-072"
+      ]
+    },
+    {
+      "id": "light.sign",
+      "name": "招牌发光字及边",
+      "materials": [
+        "PR-073",
+        "PR-074",
+        "PR-075",
+        "PR-076"
+      ]
+    },
+    {
+      "id": "light.diffuser",
+      "name": "灯罩可见表面",
+      "materials": [
+        "PR-077",
+        "PR-078",
+        "PR-079",
+        "PR-080"
+      ]
+    },
+    {
+      "id": "ceramic.glaze",
+      "name": "有釉容器和盘",
+      "materials": [
+        "PR-081",
+        "PR-082",
+        "PR-083",
+        "PR-084"
+      ]
+    },
+    {
+      "id": "ceramic.matte",
+      "name": "无釉陶及花盆",
+      "materials": [
+        "PR-085",
+        "PR-086",
+        "PR-087",
+        "PR-088"
+      ]
+    },
+    {
+      "id": "wood.crate",
+      "name": "箱体木条",
+      "materials": [
+        "PR-089",
+        "PR-090",
+        "PR-091",
+        "PR-092"
+      ]
+    },
+    {
+      "id": "rubber.tire",
+      "name": "轮胎和橡胶环",
+      "materials": [
+        "PR-093",
+        "PR-094",
+        "PR-095",
+        "PR-096"
+      ]
+    },
+    {
+      "id": "textile.furniture",
+      "name": "独立家具软面",
+      "materials": [
+        "PR-097",
+        "PR-098",
+        "PR-099",
+        "PR-100"
+      ]
+    },
+    {
+      "id": "wood.furniture",
+      "name": "家具木构件",
+      "materials": [
+        "PR-101",
+        "PR-102",
+        "PR-103",
+        "PR-104"
+      ]
+    },
+    {
+      "id": "textile.fabric",
+      "name": "可移动布与帆",
+      "materials": [
+        "PR-105",
+        "PR-106",
+        "PR-107",
+        "PR-108"
+      ]
+    },
+    {
+      "id": "paper.label",
+      "name": "物件标签和包装纸",
+      "materials": [
+        "PR-109",
+        "PR-110",
+        "PR-111",
+        "PR-112"
+      ]
+    },
+    {
+      "id": "paper.print",
+      "name": "纸制封面及书脊",
+      "materials": [
+        "PR-113",
+        "PR-114",
+        "PR-115",
+        "PR-116"
+      ]
+    },
+    {
+      "id": "food.bread",
+      "name": "烘焙食物外观",
+      "materials": [
+        "PR-117",
+        "PR-118",
+        "PR-119",
+        "PR-120"
+      ]
+    }
+  ]
 }

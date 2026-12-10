@@ -1,0 +1,7 @@
+# Preserve the exact R04 catalog, archived preview, and water receipt bytes across checkouts.
+catalog/r04.json -text
+materials/indoor/index.json -text
+materials/objects/index.json -text
+assets/r04/** -text
+assets/water/*.mjs text eol=lf
+assets/water/contract.json text eol=lf

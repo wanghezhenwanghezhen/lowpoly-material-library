@@ -1,4 +1,4 @@
-"""Check the R03 catalog and its public samples. Uses the Python standard library."""
+"""Check the public material catalogs and samples. Uses the Python standard library."""
 import hashlib
 import json
 from pathlib import Path
@@ -44,10 +44,40 @@ def check_catalog():
     selected = [i for g in groups for i in g["materials"]]
     require(len(set(selected)) == len(selected) == 91 and set(selected) <= set(ids), "Outdoor index")
     require(multi == 17, "Multiple-slot material count")
-    for scope in ("indoor", "objects"):
-        index = read(f"materials/{scope}/index.json")
-        require(index["status"] == "reserved" and index["groups"] == [], scope)
     return rows
+
+
+def check_r04():
+    data = read("catalog/r04.json")
+    require(data["revision"] == "R04" and data["color_space"] == "sRGB", "R04 metadata")
+    rows = data["materials"]
+    require(len(rows) == 240, "R04 count")
+    for scope, prefix in (("indoor", "IN"), ("objects", "PR")):
+        index = read(f"materials/{scope}/index.json")
+        require(index["scope"] == scope and index["status"] == "design_candidate", scope)
+        catalog_path = ROOT / "materials" / scope / index["catalog"]
+        require(catalog_path.resolve() == (ROOT / "catalog/r04.json").resolve(), "R04 catalog path")
+        scoped_rows = [r for r in rows if r["scope"] == scope]
+        ids = [r["id"] for r in scoped_rows]
+        require(ids == [f"{prefix}-{i:03d}" for i in range(1, 121)], f"{scope} IDs")
+        indexed = {}
+        for group in index["groups"]:
+            require(group["id"] not in indexed and group["name"], f"{scope} duplicate group")
+            indexed[group["id"]] = group["materials"]
+        require(sorted(key for keys in indexed.values() for key in keys) == ids, f"{scope} membership")
+        for row in scoped_rows:
+            key = row["id"]
+            require(key in indexed[row["subject"]], f"{key} subject")
+            require(row["material_class"] in ("MeshStandardMaterial", "MeshPhysicalMaterial"), key)
+            low, high = row["roughness_sweep"]
+            require(0 <= low <= row["parameters"]["roughness"] <= high <= 1, f"{key} roughness")
+            require(row["uv_and_channel"] and row["codex_prompt"] and row["mechanism"], f"{key} guidance")
+            require(len(row["palettes"]) == 3, f"{key} palette count")
+            for number, palette in enumerate(row["palettes"], 1):
+                require(palette["id"] == f"{key}-P{number}" and palette["rank"] == number, f"{key} palette order")
+                slots = palette["semantic_slots"]
+                require({"baseColor", "secondaryColor"} <= slots.keys() and palette["application"] in slots, f"{key} slots")
+                require(all(re.fullmatch(r"#[0-9A-Fa-f]{6}", c) for c in slots.values()), f"{key} colors")
 
 
 def check_png(data, width, height):
@@ -142,9 +172,11 @@ def check_grass():
 
 if __name__ == "__main__":
     check_examples(check_catalog())
+    check_r04()
     check_water()
     check_grass()
     print("R03 verified: 120 recipes, 360 palettes, 91 outdoor IDs, 17 multi-slot recipes.")
+    print("R04 verified: 120 indoor and 120 object recipes, with 720 palettes across both scopes.")
     print("Examples verified: 9 data maps, 1 illustration, 1 studio render, 3 embedded glTF materials.")
     print("Water sample verified: module, contract, procedural basin, recorded control comparisons and 18-frame preview.")
     print("Grass assets verified: 5 grass modules, 7 leaf shapes and synthetic fixture sources.")
