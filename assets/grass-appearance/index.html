@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>草地配色 · 五款三色</title>
+<style>
+:root{color-scheme:light;--ink:#173b31;--pine:#103e31;--line:#d7dfd6}
+*{box-sizing:border-box}
+body{font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink);margin:0;background:#f5f6f1}
+header{background:var(--pine);color:white}
+header div,main{width:min(calc(100% - 36px),1060px);margin:auto}
+header div,.row{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+h1{font-size:21px;letter-spacing:.02em;margin:16px 0}
+header span{font-size:14px;color:#cddecb}
+h2{font-size:18px;margin:0}
+main{padding:26px 0 max(24px,env(safe-area-inset-bottom))}
+label{display:flex;align-items:center;gap:9px}
+button,input{font:inherit;color:inherit;cursor:pointer;accent-color:#16553d}
+button{background:white;border:1px solid #bac9bf;border-radius:7px;padding:8px 14px}
+button:active{transform:scale(.98)}
+:focus-visible{outline:3px solid #2273af;outline-offset:3px}
+input[type=color]{width:52px;height:44px;background:white;border:1px solid var(--line);border-radius:7px;padding:3px}
+code,output{font:15px/1.45 Consolas,monospace}
+main>.row{padding-bottom:20px;border-bottom:1px solid var(--line)}
+#board{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:8px 12px;align-items:center;margin-top:16px}
+#board span{text-align:center;color:#426251}
+#board strong{font-weight:550;padding-right:14px}
+.cell{position:relative;display:flex;align-items:center;gap:12px;padding:6px;border-color:transparent;text-align:left}
+.cell[aria-pressed=true]{border-color:var(--pine);box-shadow:inset 0 0 0 1px var(--pine)}
+.cell[aria-pressed=true]:after{content:'✓';font-weight:bold;position:absolute;top:5px;right:8px}
+.chip{height:43px;width:44%;border-radius:4px;box-shadow:inset 0 0 0 1px #0001}
+#detail{margin-top:24px;border-top:1px solid var(--line);padding-top:19px}
+#chosen{font-size:20px}
+p{margin:.5em 0;color:#476052}
+#note{color:#93410e}
+#plot{display:block;width:100%;height:144px;border-radius:9px;margin-top:15px}
+#dynamic{padding:15px 0 0}
+#dynamic label{flex:1 1 290px}
+input[type=range]{flex:1 1 auto;min-width:60px;height:36px}
+footer{margin-top:22px;border-top:1px solid var(--line);padding-top:12px;font-size:14px}
+@media(hover:hover) and (pointer:fine){button:hover{border-color:#4a805f}}
+@media(max-width:760px){header div,main{width:calc(100% - 24px)}#board{gap:6px}#board strong{font-size:13px;padding:0}.cell{flex-direction:column;gap:3px;padding:5px 4px}.cell code{font-size:12px}.chip{width:100%;height:34px}.cell[aria-pressed=true]:after{background:var(--pine);color:white;line-height:18px;width:18px;text-align:center;border-radius:50%;right:6px;top:7px}header div,.row{gap:8px}h1{font-size:18px}header span{font-size:12px}main{padding-top:16px}#detail{margin-top:14px}#plot{height:118px}label{gap:6px}button{padding:7px 9px}code,output{font-size:14px}}
+</style></head>
+<body>
+<header><div><h1>草地配色对照</h1><span>原理示例 · 合成草样</span></div></header>
+<main>
+<div class="row"><label>输入原色 <input type="color" id="input" value="#8fce92"><code id="hex"></code></label><button id="reset">恢复默认</button></div>
+<div id="board" role="group" aria-label="选择一款草地和配色"></div>
+<section id="detail">
+<div class="row" aria-live="polite"><h2 id="name"></h2><code id="chosen"></code></div>
+<p id="description"></p><p id="note" role="status"></p>
+<canvas id="plot" aria-label="草叶形态与配色示意"></canvas>
+<div id="dynamic" hidden>
+<div class="row">
+<label>离开草面 <input type="range" id="age" min="0" max="3.3" value="1.8" step="0.01"><output for="age" id="time"></output></label>
+<label>风力 <input type="range" id="wind" min="0" max="2" value="0.95" step="0.01"><output for="wind" id="speed"></output></label>
+</div>
+<p>中央草叶受压后保持 1.4 秒，再用约 1.67 秒回弹。拖动时间条查看草痕变化。</p>
+</div>
+</section>
+<footer>点击色块查看示意。色号取自受光前的材质色，草样只示意形态和色彩关系。带 * 的色号已限幅。</footer>
+<noscript>请启用 JavaScript 以使用颜色计算器。</noscript>
+</main>
+<script type="module">
+// grass-appearance/1.0.0 — linear lighting is applied after this sRGB material step.
+export const styles = Object.freeze(['部分烘焙', '假草', 'Lowpoly', '写实扫描', '动态绒草']);
+export const seasons = Object.freeze(['春天', '傍晚', '秋天']);
+export const anchors = Object.freeze(['#8FCE92', '#85C389', '#A3C89D', '#83B47A', '#8EB776']);
+export const delta = Object.freeze([
+  [0, 0, 0],
+  [0.29070881226053635, -0.10547488226059648, 0.04705882352941171],
+  [-0.17346335697399518, -0.006319278980627785, 0.0039215686274509665]
+].map(Object.freeze));
+export const timing = Object.freeze({holdSeconds: 1.4, recoverySeconds: 5 / 3, swayGain: 2});
+
+const clamp = x => Math.min(1, Math.max(0, x));
+const smooth = t => t * t * (3 - 2 * t);
+function hsv(hex) {
+  if (typeof hex !== 'string' || !/^#[\da-f]{6}$/i.test(hex)) throw new TypeError('Expected #RRGGBB');
+  const [r, g, b] = hex.slice(1).match(/../g).map(pair => parseInt(pair, 16) / 255);
+  const v = Math.max(r, g, b), d = v - Math.min(r, g, b);
+  if (d === 0) return [0, 0, v];
+  const h = v === r ? (g - b) / d : v === g ? 2 + (b - r) / d : 4 + (r - g) / d;
+  return [(h / 6 + 1) % 1, d / v, v];
+}
+const base = hsv(anchors[0]);
+const offsets = anchors.map(hex => hsv(hex).map((x, i) => x - base[i]));
+
+export function palette(hex, styleIndex, seasonIndex) {
+  if (!Number.isInteger(styleIndex) || !offsets[styleIndex] ||
+      !Number.isInteger(seasonIndex) || !delta[seasonIndex]) throw new RangeError('Invalid style or season');
+  const shift = offsets[styleIndex].map((n, i) => n + delta[seasonIndex][i]);
+  const [h, a, b] = hsv(hex).map((x, i) => x + shift[i]);
+  const hue = (h + 2) % 1, s = clamp(a), v = clamp(b);
+  const rgb = [5, 3, 1].map(n => {
+    const k = (n + hue * 6) % 6;
+    return v - v * s * clamp(Math.min(k, 4 - k));
+  });
+  const result = '#' + rgb.map(x => Math.round(x * 255).toString(16).padStart(2, '0')).join('').toUpperCase();
+  return {input: hex, hex: result, rgb, hsv: [hue, a, b], clipped: s !== a || v !== b};
+}
+
+function nonNegative(n) {
+  if (!Number.isFinite(n) || n < 0) throw new RangeError('Expected a finite non-negative number');
+  return n;
+}
+function unit(n) {
+  if (nonNegative(n) > 1) throw new RangeError('Expected a number in [0, 1]');
+  return n;
+}
+
+// Measure distance to the entire swept segment, in units of the contact radius.
+export function contact(distanceRatio, force = 1, maskByte = 255) {
+  if (!Number.isInteger(maskByte) || maskByte < 0 || maskByte > 255) throw new RangeError('Invalid mask byte');
+  const edge = smooth(clamp((nonNegative(distanceRatio) - 0.4) / 0.6));
+  return unit(force) * (1 - edge) * (maskByte < 40 ? 0 : maskByte / 255);
+}
+
+// Same 8-bit quantization as a normalized pressure texture.
+export function pressureAt(ageSeconds, weight = 1) {
+  const t = clamp((nonNegative(ageSeconds) - timing.holdSeconds) / timing.recoverySeconds);
+  return Math.round(255 * unit(weight) * (1 - smooth(t))) / 255;
+}
+
+// Wind component in meters before blade-height weighting. Pin the root at f=0.
+export function windAt(x, z, seconds, speed = 0.95, pressure = 0) {
+  if (![x, z].every(Number.isFinite)) throw new TypeError('Expected finite coordinates');
+  const t = (nonNegative(seconds) % 60) * Math.PI / 30;
+  const gain = timing.swayGain * (nonNegative(speed) / (0.9 + speed)) * (1 - 0.84 * unit(pressure));
+  if (!gain) return [0, 0];
+  const phase = x * 1.72 + z * 0.53;
+  const gust = Math.sin(phase - 19 * t + 0.48 * Math.sin(1.26 * z - 7 * t));
+  const ripple = Math.sin(x * 3.1 - z * 1.04 - 31 * t);
+  const along = 0.027 * (0.73 * gust + 0.27 * ripple);
+  const across = 0.004 * Math.sin(phase * 0.68 - 13 * t);
+  return [gain * (0.955 * along - 0.296 * across), gain * (0.296 * along + 0.955 * across)];
+}
+const $ = id => document.getElementById(id);
+const captions = ['细碎短叶铺底，少量高草伸出。','规则短叶在草面密铺。','池边浅绿作基准，疏放半埋双叶。','长短叶片错落，示意扫描草面的疏密。','调整下方时间条，观察草叶从压弯到回正的过程。'];
+let style = 2, season = 0;
+const cells = [];
+function label(text, tag) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  $('board').append(el);
+}
+label('', 'span');
+seasons.forEach(t => label(t, 'span'));
+styles.forEach((name, k) => {
+  label(name, 'strong');
+  seasons.forEach((tone, s) => {
+    const button = document.createElement('button');
+    button.className = 'cell';
+    button.innerHTML = '<span class="chip"></span><code></code>';
+    button.onclick = () => {style = k; season = s; update()};
+    $('board').append(button);
+    cells.push({button, k, s});
+  });
+});
+function update() {
+  $('hex').textContent = $('input').value.toUpperCase();
+  for (const {button, k, s} of cells) {
+    const swatch = palette($('hex').textContent, k, s);
+    const selected = k === style && s === season;
+    const name = styles[k] + ' · ' + seasons[s];
+    button.setAttribute('aria-pressed', String(selected));
+    button.setAttribute('aria-label', name + ' ' + swatch.hex + (swatch.clipped ? ' 已限幅' : ''));
+    button.firstElementChild.style.background = swatch.hex;
+    button.lastElementChild.textContent = swatch.hex + (swatch.clipped ? '*' : '');
+    if (selected) {
+      $('name').textContent = name;
+      $('chosen').textContent = swatch.hex;
+      $('description').textContent = captions[k];
+      $('note').textContent = swatch.clipped ? '饱和度或明度超出范围，已限制在 0 到 1 之间。' : '';
+      $('dynamic').hidden = k !== 4;
+    }
+  }
+  draw();
+}
+function draw() {
+  const canvas = $('plot'), ctx = canvas.getContext('2d');
+  const width = canvas.clientWidth, height = canvas.clientHeight, scale = Math.min(2, devicePixelRatio);
+  canvas.width = Math.round(width * scale);
+  canvas.height = Math.round(height * scale);
+  ctx.scale(scale, scale);
+  const age = Number($('age').value), wind = Number($('wind').value);
+  $('time').value = age.toFixed(2) + ' s';
+  $('speed').value = wind.toFixed(2);
+  ctx.fillStyle = $('chosen').textContent;
+  ctx.fillRect(0, 0, width, height);
+  let seed = 42;
+  const rand = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  for (let row = 0; row < 4; row++) {
+    const step = [4, 3, 46, 2.5, 3][style];
+    for (let i = -1; i <= width / step; i++) {
+      const x = (i + rand()) * step, y = height * (0.48 + row * 0.17 + rand() * 0.08);
+      const ratio = Math.abs(x - width / 2) / Math.min(115, width * 0.3);
+      const pressure = style === 4 ? pressureAt(age, contact(ratio)) : 0;
+      const sway = style === 4 ? windAt(x / 120, row * 0.2, age, wind, pressure)[0] * 330 : 0;
+      const h = [rand() < 0.05 ? 38 : 13, 22, 25, 20 + rand() * 22, 44][style];
+      const w = style === 2 ? 7 : 1.65;
+      for (const side of (style === 2 ? [-1, 1] : [1])) {
+        const lean = style === 2 ? 15 * side : (rand() - 0.5) * (style === 1 ? 3 : 17);
+        const tipX = x + lean * (1 - 0.76 * pressure) + sway + 34 * pressure;
+        const tipY = y - h * (1 - 0.80 * pressure) * (style === 1 ? 1 : 0.75 + rand() * 0.25);
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.lineTo((x + tipX) / 2 - w, (y + tipY) / 2);
+        ctx.lineTo(tipX, tipY);
+        ctx.lineTo((x + tipX) / 2 + w, (y + tipY) / 2);
+        ctx.fillStyle = rand() < 0.5 ? 'rgba(255,255,255,0.27)' : 'rgba(0,24,18,0.24)';
+        ctx.fill();
+      }
+    }
+  }
+}
+$('reset').onclick = () => {
+  style = 2; season = 0;
+  for (const id of ['input', 'age', 'wind']) $(id).value = $(id).defaultValue;
+  update();
+};
+$('input').oninput = update;
+$('age').oninput = $('wind').oninput = draw;
+window.addEventListener('resize', draw);
+update();
+</script></body></html>
